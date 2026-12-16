@@ -9,215 +9,164 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Quicksand:wght@500;600;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
 <style>
-  @page { size: A4; margin: 11mm 12mm; }
   :root{
     --navy:#1B3A5C; --blue:#2A4C8F; --cta:#0D4AE6; --bg:#F4F8FC; --card:#fff;
     --red:#FF1F3D; --red-bg:#FFEEF1; --green:#2D9A4D; --green-bg:#E9F6EE;
-    --ink:#1f2a34; --muted:#66737f; --line:#E1E9F2;
+    --ink:#1f2a34; --muted:#5b6872; --line:#E1E9F2;
     --grad:linear-gradient(90deg,#1B03A3,#213586,#27686A,#2D9A4D,#33CD31,#39FF14);
   }
   *{box-sizing:border-box}
-  body{margin:0;font-family:'Montserrat',system-ui,sans-serif;background:var(--bg);color:var(--ink);
-       font-size:13px;line-height:1.6;font-weight:500;-webkit-print-color-adjust:exact;print-color-adjust:exact;
-       max-width:730px;margin:0 auto;padding:22px 18px 40px}
-
-  .hero{background:#080808;border-radius:14px;padding:24px 30px 20px;margin-bottom:8px}
-  .hero-row{display:flex;align-items:center;gap:30px}
-  .hero img{height:158px;width:auto;flex-shrink:0}
-  .htext{flex:1;text-align:left}
-  .htext .tag{font-family:'Quicksand',sans-serif;font-size:10px;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;color:#8FB9C9}
-  .htext .claim{font-family:'Montserrat',sans-serif;color:#E4EDF4;font-size:15px;font-weight:600;margin:9px 0 0;line-height:1.45}
-  .htext .pillars{display:flex;align-items:center;gap:11px;margin-top:14px;font-family:'Quicksand',sans-serif;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#EAF2F7}
-  .htext .pillars i{width:5px;height:5px;border-radius:50%;background:var(--red);display:inline-block}
-  .hero .gradline{height:3px;border-radius:3px;background:var(--grad);margin:16px 0 0;width:100%}
-
-  h1{font-size:25px;font-weight:800;letter-spacing:-0.6px;color:var(--navy);margin:22px 0 6px;line-height:1.13}
-  .lead{font-size:14.5px;font-weight:600;color:var(--ink)}
-  .quote{font-family:'Quicksand',sans-serif;font-style:italic;color:var(--navy);font-weight:600}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0 auto;font-family:'Montserrat',system-ui,sans-serif;background:var(--bg);color:var(--ink);
+       font-size:16px;line-height:1.5;font-weight:500;max-width:760px;padding:14px 14px 36px;overflow-x:hidden}
   p{margin:8px 0}
-  .over{font-family:'Quicksand',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--blue);margin:0 0 7px;display:flex;align-items:center;gap:8px}
+  b{font-weight:700;color:var(--navy)}
+
+  .hero{background:#080808;border-radius:14px;padding:18px 18px 14px;text-align:center}
+  .hero img{height:110px;width:auto;max-width:100%}
+  .hero .tag{font-family:'Quicksand',sans-serif;font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#8FB9C9;margin-top:8px}
+  .hero .gradline{height:3px;border-radius:3px;background:var(--grad);margin:12px 0 0}
+
+  h1{font-size:26px;font-weight:800;letter-spacing:-.6px;color:var(--navy);margin:24px 0 8px;line-height:1.15}
+  .lead{font-size:17px;font-weight:600}
+  h2{font-size:21px;font-weight:800;letter-spacing:-.3px;color:var(--navy);margin:0 0 10px;line-height:1.2}
+  .over{font-family:'Quicksand',sans-serif;font-size:12px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--blue);margin:0 0 6px;display:flex;align-items:center;gap:8px}
   .over::before{content:"";width:16px;height:3px;border-radius:2px;background:var(--blue)}
+  .note{font-size:15px;color:var(--muted);line-height:1.45}
 
-  .card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--navy);
-        border-radius:0 9px 9px 0;padding:16px 20px;margin:14px 0;box-shadow:0 2px 9px rgba(11,27,46,.08);break-inside:avoid}
-  .card h2{font-size:17px;font-weight:800;letter-spacing:-0.3px;color:var(--navy);margin:0 0 9px}
+  section{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:0 12px 12px 0;
+          padding:20px 18px;margin:18px 0;box-shadow:0 2px 9px rgba(11,27,46,.07)}
+  .tagline{font-size:18px;font-weight:700;color:var(--navy);margin-top:14px}
 
-  ul{margin:9px 0;padding:0;list-style:none}
-  li{margin:11px 0;padding-left:26px;position:relative}
-  li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:800;font-size:14px}
-  li b{color:var(--navy);font-weight:700}
+  /* Pasos con mockups */
+  .story{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:12px -18px 6px;padding:4px 18px 14px;-webkit-overflow-scrolling:touch}
+  .story>div{flex:0 0 82%;scroll-snap-align:center;display:flex;flex-direction:column}
+  .step{font-size:16px;font-weight:700;color:var(--navy);margin:0 0 10px;line-height:1.35;min-height:6.1em}
+  .step i{font-style:normal;display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;align-items:center;justify-content:center;font-size:16px;margin-bottom:6px}
+  .hint{font-size:14px;color:var(--muted);text-align:center;margin:0}
 
-  .rule{background:var(--navy);color:#fff;border-radius:8px;padding:12px 16px;margin:13px 0 2px;font-size:12.5px;font-weight:600;position:relative;overflow:hidden}
-  .rule::after{content:"";position:absolute;left:0;top:0;height:100%;width:4px;background:var(--grad)}
+  .sim{--cba:#1E3A34;--cba-cream:#F2F2ED;--cba-terra:#C8481F;flex:1;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 22px rgba(11,27,46,.12);overflow:hidden}
+  .sim .brandbar{background:var(--cba);color:#fff;padding:9px 14px;font-size:13px;font-weight:600}
+  .sim .brandbar b{color:#fff;font-weight:800;font-family:'Syne',sans-serif}
+  .sim .body{padding:14px;background:var(--cba-cream);height:100%}
+  .sim .t{font-family:'Syne',sans-serif;font-weight:700;color:var(--cba);font-size:17px;line-height:1.3;margin:0 0 10px}
+  .sim .prog{height:5px;background:#E2E2DA;border-radius:3px;margin:0 0 12px;overflow:hidden}
+  .sim .prog i{display:block;height:100%;background:var(--cba-terra)}
+  .sim .chip{display:block;background:#fff;border:1px solid #E2E2DA;border-radius:9px;padding:8px 11px;margin:6px 0;font-size:14px;font-weight:600;color:var(--ink)}
+  .sim .chip.on{border-color:var(--cba);background:var(--cba);color:#fff}
+  .sim .big{font-family:'Syne',sans-serif;font-weight:700;color:var(--cba);font-size:26px;line-height:1.1;margin:2px 0 10px}
+  .sim .bar{display:flex;align-items:center;gap:8px;font-size:13px;margin:6px 0;color:var(--muted)}
+  .sim .bar span{flex:0 0 62px}
+  .sim .bar i{display:block;height:13px;border-radius:3px;background:#C9CFC9}
+  .sim .bar i.cba{background:var(--cba)}
+  .sim .months{display:flex;align-items:flex-end;gap:2px;height:34px;margin:10px 0 2px}
+  .sim .months i{flex:1;background:var(--cba-terra);opacity:.75;border-radius:2px 2px 0 0}
+  .sim .wa{display:block;text-align:center;background:var(--cba-terra);color:#fff;font-weight:700;border-radius:8px;padding:10px;font-size:14px;margin:6px 0}
+  .sim .ghost{display:block;text-align:center;background:#fff;border:1px solid var(--cba);color:var(--cba);font-weight:700;border-radius:8px;padding:9px;font-size:14px;margin-top:8px}
+
+  /* Tarjetas con icono */
+  .grid3,.grid6{display:grid;gap:12px;margin:12px 0}
+  .tile{display:flex;gap:12px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .ic{flex:0 0 44px;height:44px;border-radius:12px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
+  .ic.g{background:var(--green)}
+  .tile p{margin:0}
+  .tile .k{font-weight:800;color:var(--navy);display:block}
+  .strong{background:var(--green-bg);border-radius:10px;padding:12px 14px;margin:12px 0 0;font-weight:600}
+
+  .big-card{background:var(--red-bg);border-radius:14px;padding:22px 18px;text-align:center;margin:8px 0}
+  .big-card .num{font-size:44px;font-weight:800;color:var(--red);line-height:1}
+  .big-card .sub{font-size:18px;font-weight:700;color:var(--navy);margin-top:8px}
+
+  .btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:16px;padding:15px 20px;border-radius:999px;margin-top:14px}
+  .btn-dl{background:var(--navy);color:#fff}
+  .btn-sec{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+
+  /* Precio */
+  details.reveal{margin:14px 0 0}
+  details.reveal>summary{display:block;list-style:none;cursor:pointer;text-align:center;background:var(--cta);color:#fff;font-weight:800;font-size:17px;line-height:1.35;padding:18px 16px;border-radius:12px;box-shadow:0 4px 14px rgba(13,74,230,.28)}
+  details.reveal>summary::-webkit-details-marker{display:none}
+  details.reveal>summary::after{content:" \2193"}
+  details.reveal[open]>summary::after{content:" \2191"}
+  details.reveal[open]>summary{margin-bottom:14px}
+  .opts{display:grid;gap:14px;margin:12px 0}
+  .opt{border:2px solid var(--line);border-radius:14px;padding:18px 16px;background:#FAFCFE}
+  .opt.good{border-color:var(--green);background:var(--green-bg)}
+  .opt .lbl{font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+  .opt.good .lbl{color:var(--green)}
+  .opt .num{font-size:38px;font-weight:800;color:var(--navy);line-height:1.1;margin:6px 0 2px}
+  .opt .num s{font-size:22px;color:#5b6475;font-weight:600;margin-right:8px;text-decoration-thickness:2px}
+  .nw{white-space:nowrap}
+  .opt .cond{font-size:15px;color:var(--muted);margin:0 0 8px}
+  .common{background:var(--navy);color:#fff;border-radius:14px;padding:18px 16px;margin:14px 0}
+  .common h3{margin:0 0 10px;font-size:18px;font-weight:800;color:#fff}
+  .common b{color:#8DF0A6}
+  .common ul{margin:0;padding:0;list-style:none}
+  .common li{margin:8px 0;padding-left:0}
+  .common .own{margin:10px 0 0;font-size:15px;color:rgba(255,255,255,.85)}
+
+  /* Gráfico */
+  .chart{display:flex;gap:14px;align-items:flex-end;height:230px;margin:14px 0 8px}
+  .col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center}
+  .col .val{font-weight:800;font-size:22px;color:var(--navy);line-height:1.15;margin-bottom:6px}
+  .col .bar{border-radius:8px 8px 0 0;background:#B8C2CC}
+  .col.good .bar{background:var(--green)}
+  .col.good .val{color:var(--green)}
+  .col .cap{font-size:14px;color:var(--ink);font-weight:600;margin-top:8px;line-height:1.3}
+  .rule{background:var(--navy);color:#fff;border-radius:10px;padding:14px 16px;font-weight:700;margin:10px 0 0}
   .rule b{color:#8DF0A6}
 
-  table{width:100%;border-collapse:collapse;margin:11px 0;font-size:13px}
-  th,td{border-bottom:1px solid var(--line);padding:11px 6px;text-align:left;vertical-align:top}
-  th{font-size:9.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--navy)}
-  td.k{font-weight:600;color:var(--ink)}
-  td.v{text-align:right;font-weight:800;color:var(--navy);white-space:nowrap;font-size:17px}
-  td.v small{display:block;font-size:10.5px;font-weight:600;color:var(--muted)}
-  .note{font-size:11px;color:var(--muted);font-weight:500;line-height:1.5}
+  section.guar{border-left-color:var(--red)}
+  section.guar h2{color:var(--red)}
 
-  /* Pasos */
-  .steps{margin:10px 0 4px;padding:0;list-style:none}
-  .steps li{padding-left:0;margin:0;display:flex;gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
-  .steps li:last-child{border-bottom:0}
-  .steps li::before{content:none}
-  .steps .when{flex:0 0 120px;font-family:'Quicksand',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--blue);padding-top:2px}
-  .steps .what b{color:var(--navy)}
-
-  /* Maqueta del simulador */
-  .sim-wrap{display:flex;gap:18px;align-items:stretch;margin:12px 0 4px}
-  /* La maqueta usa los colores y la letra de CBA (web cbacostabrava.com) */
-  .sim{--cba:#1E3A34;--cba-cream:#F2F2ED;--cba-terra:#C8481F;flex:0 0 270px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 22px rgba(11,27,46,.12);overflow:hidden}
-  .sim .brandbar{background:var(--cba);color:#fff;padding:9px 14px;font-size:10px;font-weight:600;letter-spacing:.4px}
-  .sim .brandbar b{color:#fff;font-weight:800;font-family:'Syne',sans-serif;letter-spacing:.6px}
-  .sim .body{padding:13px 14px 14px;background:var(--cba-cream)}
-  .sim .t{font-family:'Syne',sans-serif;font-weight:700;color:var(--cba);font-size:14px;line-height:1.3;margin:0 0 9px}
-  .sim .f{display:flex;justify-content:space-between;gap:8px;background:#fff;border:1px solid #E2E2DA;border-radius:8px;padding:6px 9px;margin:5px 0;font-size:11px}
-  .sim .f span{color:var(--muted)}
-  .sim .f b{color:var(--ink)}
-  .sim .res{background:#fff;border-left:3px solid var(--cba);border-radius:0 9px 9px 0;padding:9px 11px;margin:10px 0 8px;font-size:11.5px;line-height:1.45}
-  .sim .res b{color:var(--cba);font-size:15px}
-  .sim .award{font-size:9.5px;font-weight:700;color:var(--cba);text-align:center;margin:0 0 8px;letter-spacing:.3px}
-  .sim .wa{display:block;text-align:center;background:var(--cba-terra);color:#fff;font-weight:700;border-radius:8px;padding:8px;font-size:11.5px}
-  .sim-side{flex:1}
-  /* Recorrido de 3 pantallas */
-  .story{display:flex;gap:12px;margin:14px 0 6px}
-  .story>div{flex:1 1 0;min-width:0;display:flex;flex-direction:column}
-  .story .sim{flex:1 1 auto;min-width:0}
-  .story .sim .body{height:100%}
-  .story .step{font-family:'Quicksand',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--blue);margin:0 0 5px;text-align:center}
-  .sim .prog{height:4px;background:#E2E2DA;border-radius:3px;margin:0 0 10px;overflow:hidden}
-  .sim .prog i{display:block;height:100%;background:var(--cba-terra);border-radius:3px}
-  .sim .chip{display:block;background:#fff;border:1px solid #E2E2DA;border-radius:9px;padding:7px 10px;margin:5px 0;font-size:11px;font-weight:600;color:var(--ink)}
-  .sim .chip.on{border-color:var(--cba);background:var(--cba);color:#fff}
-  .sim .big{font-family:'Syne',sans-serif;font-weight:700;color:var(--cba);font-size:21px;line-height:1.1;margin:2px 0 8px}
-  .sim .bar{display:flex;align-items:center;gap:7px;font-size:10px;margin:5px 0;color:var(--muted)}
-  .sim .bar span{flex:0 0 44px}
-  .sim .bar i{display:block;height:11px;border-radius:3px;background:#C9CFC9}
-  .sim .bar i.cba{background:var(--cba)}
-  .sim .months{display:flex;align-items:flex-end;gap:2px;height:30px;margin:9px 0 2px}
-  .sim .months i{flex:1;background:var(--cba-terra);opacity:.75;border-radius:2px 2px 0 0}
-  .sim .mlab{font-size:8.5px;color:var(--muted);display:flex;justify-content:space-between;margin-bottom:6px}
-  .sim .ghost{display:block;text-align:center;background:#fff;border:1px solid var(--cba);color:var(--cba);font-weight:700;border-radius:8px;padding:7px;font-size:11px;margin-top:6px}
-  .tagmini{display:inline-block;font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
-
-  /* Partners */
-  .who td.k{width:34%}
-
-  .anchorbox{display:flex;gap:12px;margin:10px 0 6px}
-  .anchorbox .a{flex:1;border:1px solid var(--line);border-radius:9px;padding:12px 14px;background:#FAFCFE}
-  .anchorbox .a.good{border-color:var(--green);background:var(--green-bg)}
-  .anchorbox .a .lbl{font-size:9.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
-  .anchorbox .a .num{font-size:22px;font-weight:800;color:var(--navy);margin:3px 0}
-  .anchorbox .a.good .num{color:var(--green)}
-  .anchorbox .a p{margin:2px 0;font-size:12px}
-
-  .card.guarantee{border-left-color:var(--red)}
-  .card.guarantee h2{color:var(--red)}
-  .badge-h{display:inline-flex;align-items:center;gap:5px;background:var(--red-bg);color:var(--red);font-size:9.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 11px;border-radius:12px;margin-bottom:9px}
-  .ask{display:flex;gap:11px;align-items:flex-start;background:var(--green-bg);border-radius:8px;padding:11px 14px;margin:8px 0;font-size:12.5px}
-  .ask .n{font-weight:800;color:var(--green);font-size:17px;line-height:1}
-
-  .cta{background:var(--navy);color:#fff;border-radius:11px;padding:19px 22px;margin:17px 0;break-inside:avoid;position:relative;overflow:hidden}
+  .cta{background:var(--navy);color:#fff;border-radius:14px;padding:22px 18px;margin:18px 0;position:relative;overflow:hidden}
   .cta::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:4px;background:var(--grad)}
-  .cta b{font-size:18px;color:#fff;font-weight:800}
-  .cta .hl{color:#8DF0A6;font-weight:700}
-  .cta p{margin:7px 0 0;font-size:13px}
+  .cta h2{color:#fff}
+  .cta .btn{background:#fff;color:var(--navy)}
+  .cta .by{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.2);font-size:15px}
+  .cta .by b{color:#fff;font-size:17px;margin-right:8px}
 
-  .cta .btn{display:inline-block;margin-top:14px;background:#fff;color:var(--navy);font-weight:800;font-size:14px;padding:11px 20px;border-radius:999px;text-decoration:none}
-  .cta .by{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.18);font-size:12px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
-  .cta .by b{font-size:14px}
-  .cta .by span{color:rgba(255,255,255,.7)}
-  .sign{font-size:14px;margin-top:16px}
-  .sign b{color:var(--navy)}
-  .sign .q{font-family:'Quicksand',sans-serif;font-weight:700}
-  .sign .dot{color:var(--red)}
+  .foot{margin-top:24px;text-align:center}
+  .foot .fgrad{height:3px;width:64px;border-radius:3px;background:var(--grad);margin:0 auto 12px}
+  .foot .fbrand{font-family:'Quicksand',sans-serif;font-size:20px;font-weight:700;color:var(--navy)}
+  .foot .dot{color:var(--red)}
+  .foot .fpillars{font-family:'Quicksand',sans-serif;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--navy);margin-top:8px}
+  .foot .fmeta{font-size:14px;color:var(--muted);margin-top:8px}
 
-  .foot{margin-top:26px;padding-top:18px;text-align:center}
-  .foot .fgrad{height:3px;width:64px;border-radius:3px;background:var(--grad);margin:0 auto 13px}
-  .foot .fbrand{font-family:'Quicksand',sans-serif;font-size:19px;font-weight:700;color:var(--navy);letter-spacing:-0.3px}
-  .foot .fbrand .dot{color:var(--red)}
-  .foot .ftag{font-family:'Quicksand',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--blue);margin-top:5px}
-  .foot .fpillars{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:10px;font-family:'Quicksand',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--navy)}
-  .foot .fpillars i{width:4px;height:4px;border-radius:50%;background:var(--red);display:inline-block}
-  .foot .fmeta{font-size:10.5px;color:var(--muted);margin-top:7px}
-
-  /* Plegables */
-  details{margin:10px 0 2px}
-  details>summary{cursor:pointer;color:var(--navy);font-weight:700;font-size:12.5px;list-style:none;padding:6px 0}
-  details>summary::-webkit-details-marker{display:none}
-  details>summary::after{content:" \25B8"}
-  details[open]>summary::after{content:" \25BE"}
-  details.reveal{margin:16px 0}
-  details.reveal>summary{display:block;text-align:center;background:var(--cta);color:#fff;font-weight:800;font-size:17px;line-height:1.35;padding:20px 22px;border-radius:12px;box-shadow:0 4px 14px rgba(13,74,230,.28)}
-  details.reveal>summary::after{content:" \2192"}
-  details.reveal[open]>summary::after{content:" \2193"}
-  details.reveal[open]>summary{margin-bottom:14px}
-  .btn-dl{display:inline-block;margin-top:6px;background:var(--navy);color:#fff;font-weight:800;font-size:14px;padding:12px 22px;border-radius:999px;text-decoration:none}
-  .anchorbox.two .a .num span{font-size:13px}
-
-  @media(max-width:640px){
-    body{padding:16px 13px 30px}
-    details.reveal>summary{font-size:15px;padding:18px 16px}
-    .hero{padding:22px 18px 16px}
-    .hero-row{flex-direction:column;gap:14px;text-align:center}
-    .hero img{height:120px}
-    .htext{text-align:center}
-    .htext .pillars{justify-content:center}
-    .htext .claim{font-size:13.5px}
-    h1{font-size:21px}.card{padding:14px 16px}td.v{font-size:15px}
-    th{display:none}
-    tr{display:flex;flex-direction:column;border-bottom:1px solid var(--line)}
-    td{border-bottom:0}
-    td.v{text-align:left;padding-top:0}
-    .who td.k{width:auto;padding-bottom:0}
-    .steps li{flex-direction:column;gap:3px}
-    .steps .when{flex:none}
-    .sim-wrap,.anchorbox,.story{flex-direction:column}
-    .sim,.story .sim{flex:none;width:100%;max-width:320px;margin:0 auto}
-    .story .step{margin-top:8px}
+  @media(min-width:700px){
+    body{padding:22px 18px 40px}
+    .hero img{height:140px}
+    h1{font-size:32px}
+    section{padding:24px 26px}
+    .story{overflow:visible;margin:12px 0 6px;padding:4px 0 8px}
+    .story>div{flex:1 1 0;min-width:0}
+    .step{min-height:0}
+    .grid3{grid-template-columns:repeat(3,1fr)}
+    .grid3 .tile{flex-direction:column}
+    .grid6{grid-template-columns:repeat(2,1fr)}
+    .opts{grid-template-columns:1fr 1fr}
+    .btn{display:inline-block;padding:14px 28px}
+    .hint{display:none}
   }
 </style>
 </head>
 <body>
   <div class="hero">
-    <div class="hero-row">
-      <img src="hia-hero.png" alt="HUMAN-IA">
-      <div class="htext">
-        <div class="tag">Tecnolog·IA con Alma</div>
-        <p class="claim">Liberamos tu tiempo del trabajo repetitivo para que te enfoques en lo que de verdad importa.</p>
-        <div class="pillars"><span>Crecer</span><i></i><span>Conectar</span><i></i><span>Evolucionar</span></div>
-      </div>
-    </div>
+    <img src="hia-hero.png" alt="HUMAN-IA">
+    <div class="tag">Tecnolog·IA con Alma</div>
     <div class="gradline"></div>
   </div>
 
   <h1>Alex, un sistema para que los propietarios vengan a CBA</h1>
-  <p class="lead">Hola Alex,</p>
-  <p>De tus audios me quedo con una cosa: <b>fuiste a las inmobiliarias y les ofreciste 400 € por cada propietario que te pasaran, y no quisieron.</b> Tenías razón en la idea y te equivocaste de puerta: la inmobiliaria vive de vender pisos, y a tus propietarios los conoce quien entra en sus pisos.</p>
-  <p>Aquí tienes a quién me refiero, el sistema que te monto para llegar a ellos y cómo lo hacemos a medias: yo pongo mis horas, tú pones un arranque, y lo paga lo que ganes con él.</p>
+  <p class="lead">Ofreciste 400 € a las inmobiliarias por cada propietario y no quisieron. La idea era buena; la puerta, no: a tus propietarios los conoce quien entra en sus pisos.</p>
 
-  <div class="card">
-    <div class="over">Lo que pasa hoy</div>
-    <h2>Todos gritan lo mismo en Instagram</h2>
-    <p>Rentitup, Welcs y compañía ya anuncian lo mismo a propietarios: <span class="quote">«no lo gestiones tú»</span>. En sus comentarios, gente que no encaja, desconfianza y algún <span class="quote">«voltors»</span>. Y tú, compitiendo con quien tiene más presupuesto.</p>
-    <div class="rule">Un propietario no le confía su piso a un anuncio. Se lo confía a <b>alguien que le recomienda una persona de confianza</b>, y después de <b>ver con sus números</b> que gana más.</div>
-  </div>
-
-  <div class="card">
-    <div class="over">La película</div>
-    <h2>Un regalo útil y quien lo reparte</h2>
-    <p><b>1 · El regalo: «¿Le estás sacando todo el rendimiento a tu piso?»</b> Una experiencia de un minuto en el móvil, una pregunta por pantalla. Al final ve lo que gana hoy frente a lo que podría ganar con CBA, mes a mes y en euros al año.</p>
-    <p>Los números salen <b>de tu cartera real</b> (Santa Mónica, Kalm y Cala Morisca en Tossa; Faro, Fenals Beach y Vela en Lloret; tus casas del Empordà y Barcelona), no de una media de internet. Y lleva tu sello: <b>el premio Traveller Review Award 2025 de Booking</b>.</p>
-
+  <section>
+    <div class="over">Cómo funciona</div>
+    <h2>Tres pasos</h2>
     <div class="story">
       <div>
-        <p class="step">1 · Pregunta a pregunta</p>
+        <p class="step"><i>1</i><br>Un colaborador (limpieza, gestoría, mantenimiento) le pasa su QR al propietario</p>
         <div class="sim" aria-label="Pantalla 1 del simulador">
-          <div class="brandbar">Limpiezas Marta · con <b>CBA COSTA BRAVA</b></div>
+          <div class="brandbar">Limpiezas Marta · con <b>CBA</b></div>
           <div class="body">
             <div class="prog"><i style="width:40%"></i></div>
             <p class="t">¿Dónde está tu piso?</p>
@@ -225,260 +174,144 @@
             <span class="chip">Lloret de Mar</span>
             <span class="chip">Blanes</span>
             <span class="chip">Empordà</span>
-            <span class="chip">Barcelona · Badalona</span>
           </div>
         </div>
       </div>
       <div>
-        <p class="step">2 · Su resultado, en vivo</p>
+        <p class="step"><i>2</i><br>El propietario se hace la cuenta en un minuto: lo que gana hoy y lo que ganaría con CBA, con tus números reales</p>
         <div class="sim" aria-label="Pantalla 2 del simulador">
-          <div class="brandbar">Limpiezas Marta · con <b>CBA COSTA BRAVA</b></div>
+          <div class="brandbar">Limpiezas Marta · con <b>CBA</b></div>
           <div class="body">
             <p class="t">Tu piso podría dejarte</p>
-            <p class="big">+ … €<br>al año</p>
+            <p class="big">+ … € al año</p>
             <div class="bar"><span>Hoy</span><i style="width:48%"></i></div>
             <div class="bar"><span>Con CBA</span><i class="cba" style="width:86%"></i></div>
             <div class="months"><i style="height:25%"></i><i style="height:28%"></i><i style="height:38%"></i><i style="height:52%"></i><i style="height:62%"></i><i style="height:82%"></i><i style="height:100%"></i><i style="height:100%"></i><i style="height:76%"></i><i style="height:50%"></i><i style="height:30%"></i><i style="height:36%"></i></div>
-            <div class="mlab"><span>ene</span><span>jul</span><span>dic</span></div>
-            <p class="award">★ Traveller Review Award 2025 · Booking.com</p>
           </div>
         </div>
       </div>
       <div>
-        <p class="step">3 · Un toque y actúa</p>
+        <p class="step"><i>3</i><br>Te escribe por WhatsApp, el asistente le da hora y tú cierras</p>
         <div class="sim" aria-label="Pantalla 3 del simulador">
-          <div class="brandbar">Limpiezas Marta · con <b>CBA COSTA BRAVA</b></div>
+          <div class="brandbar">Limpiezas Marta · con <b>CBA</b></div>
           <div class="body">
             <p class="t">¿Hablamos de tu piso?</p>
             <span class="wa">Escribir a CBA por WhatsApp</span>
-            <p class="note" style="margin:5px 0 4px;font-size:9.5px;text-align:center">El mensaje ya lleva su resultado</p>
             <span class="ghost">Recibir mi informe en PDF</span>
-            <span class="ghost">¿Conoces a otro propietario? Envíaselo</span>
           </div>
         </div>
       </div>
     </div>
-    <p class="note" style="text-align:center">Ejemplo de pantallas con los colores de CBA. Las cifras saldrán de tus números reales.</p>
+    <p class="hint">Desliza para ver los pasos →</p>
+    <p class="tagline">Nadie llama en frío: es el propietario quien pide hablar contigo.</p>
+  </section>
 
-    <div class="card" style="margin:14px 0 6px;border-left-color:var(--green);box-shadow:none;background:var(--green-bg)">
-      <div class="over" style="color:var(--green)">Todo en uno</div>
-      <h2>Su informe se vende solo y además te hace publicidad</h2>
-      <p>El propietario recibe en el móvil <b>su informe personal en PDF</b>, con datos reales y qué haría CBA con su piso: <b>el informe ya lo vende</b>. Y como le sorprende, <b>lo reenvía</b> a otros propietarios con tu marca y tu premio: publicidad gratis para CBA, y el sistema sigue sabiendo de qué colaborador vino.</p>
+  <section>
+    <div class="over">Qué gana cada uno</div>
+    <h2>Todos salen ganando</h2>
+    <div class="grid3">
+      <div class="tile"><span class="ic">🤝</span><p><span class="k">Colaborador</span>150 € por propietario que firme + más trabajo de tus pisos</p></div>
+      <div class="tile"><span class="ic">📈</span><p><span class="k">Propietario</span>Ve en euros cuánto más puede ganar</p></div>
+      <div class="tile"><span class="ic g">🏠</span><p><span class="k">Tú</span>Propietarios que llegan recomendados</p></div>
     </div>
+    <p class="strong">Aun pagando 150 €, cada propietario te cuesta menos de la mitad de aquellos 400 €.</p>
+  </section>
 
-    <p style="margin-top:12px"><b>2 · Quién lo reparte: la gente que ya entra en esos pisos.</b> Cada colaborador tiene <b>su propia versión con su nombre</b>, su QR y su enlace. No vende nada; solo hace una pregunta:</p>
-    <div class="rule" style="text-align:center;font-size:14px">«¿Estás seguro de que le estás sacando <b>todo el rendimiento</b> a tu piso? Mira esto.»</div>
-    <p style="margin-top:10px">Nadie llama en frío: <b>es el propietario quien pide hablar contigo</b>.</p>
-
-    <details>
-      <summary>Ver el detalle: cómo funciona, paso a paso</summary>
-      <ol class="steps">
-        <li><span class="when">1 · Se lo enseñan</span><span class="what">La limpiadora, el gestor o el administrador le hace la pregunta y le pasa su enlace o su QR.</span></li>
-        <li><span class="when">2 · Se hace la cuenta</span><span class="what">El propietario rellena el simulador en un minuto y <b>ve la diferencia</b> entre lo que gana y lo que podría ganar.</span></li>
-        <li><span class="when">3 · Te escribe</span><span class="what">Pulsa el botón de WhatsApp. Un asistente le responde al momento, confirma zona, licencia y situación, y <b>le ofrece hora para hablar contigo</b>.</span></li>
-        <li><span class="when">4 · Te llega la ficha</span><span class="what">Recibes en el móvil quién es, su piso, sus números, de qué colaborador viene y qué le preocupa. Llamas sabiendo lo que vas a decir.</span></li>
-        <li><span class="when">5 · Tú cierras</span><span class="what">Hablas con él y decides. El sistema apunta en qué punto está cada propietario.</span></li>
-        <li><span class="when">6 · Seguimiento</span><span class="what">Si aún no está listo, el sistema le escribe una vez al mes con algo útil (precios de la temporada en su zona, novedades sobre las licencias) hasta que lo esté.</span></li>
-      </ol>
-      <div class="rule">La IA calcula, filtra y prepara; <b>tú hablas con las personas y decides</b>. Tu tiempo va a los propietarios que ya quieren hablar contigo.</div>
-    </details>
-  </div>
-
-  <div class="card">
-    <div class="over">Tus colaboradores</div>
-    <h2>A quién se lo das y por qué les interesa</h2>
-    <p>Hoy esa gente ve a las gestoras como una amenaza. Tú les das la vuelta. Por pasar un enlace, cada colaborador gana tres cosas:</p>
-    <div class="ask"><span class="n">€</span><span><b>150 € por cada propietario que firme contigo.</b> El sistema apunta quién trajo a quién y te avisa cuando toca pagar. La cifra la fijas tú.</span></div>
-    <div class="ask"><span class="n">+</span><span><b>Más trabajo:</b> siguen en ese piso y les pasas trabajo de tus otros pisos.</span></div>
-    <div class="ask"><span class="n">♥</span><span><b>Tu confianza:</b> pasan a ser tu equipo de referencia en su zona.</span></div>
-    <details>
-      <summary>Ver el detalle: qué ve y qué gana cada tipo de colaborador</summary>
-      <p class="note">Las cuentas: aun pagando 150 € al colaborador, cada propietario te cuesta menos de la mitad de los 400 € que ofrecías a las inmobiliarias.</p>
-      <table class="who">
-        <tr><th>Quién</th><th>Qué ve</th><th>Qué gana además</th></tr>
-        <tr><td class="k">Limpieza</td><td>Al propietario que lo hace todo solo y va desbordado</td><td>Conserva el piso y recibe más pisos tuyos</td></tr>
-        <tr><td class="k">Lavanderías y mantenimiento</td><td>Las incidencias y las prisas de cada cambio de huésped</td><td>Trabajo fijo de toda tu cartera</td></tr>
-        <tr><td class="k">Gestorías</td><td>Quién tiene licencia y cuánto factura (le llevan la renta y la tasa turística)</td><td>Cada propietario nuevo tuyo necesita gestor: se lo pasas</td></tr>
-        <tr><td class="k">Administradores de fincas</td><td>Las quejas de vecinos por los pisos turísticos</td><td>Menos problemas en el edificio: tú pones normas y controlas a los huéspedes</td></tr>
-      </table>
-    </details>
-  </div>
-
-  <div class="card">
+  <section>
     <div class="over">Lo que te monto</div>
-    <h2>Un sistema que trabaja para ti y no se apaga</h2>
-    <ul>
-      <li><b>El simulador con la imagen de CBA,</b> en tu web y en tu Instagram, y una versión para cada colaborador (nombre, QR, enlace y cartel).</li>
-      <li><b>El informe en PDF</b> personal, que el propietario puede reenviar.</li>
-      <li><b>El asistente de WhatsApp:</b> responde al momento, filtra y agenda la llamada contigo.</li>
-      <li><b>La ficha de cada propietario en tu móvil</b> y un panel sencillo.</li>
-      <li><b>Tu lista diaria de 3 llamadas,</b> con la ficha de cada colaborador.</li>
-      <li><b>El guion de llamada,</b> preparado juntos y pulido cada semana.</li>
-      <li><b>Tu línea de llamadas con entrenador:</b> grabación con aviso, resumen y ficha rellena sola.</li>
-      <li><b>El seguimiento automático</b> de los propietarios que aún no están listos.</li>
-    </ul>
-    <details>
-      <summary>Ver el detalle: el texto completo y el plan de 6 semanas</summary>
-      <ul>
-        <li><b>El simulador interactivo, con la imagen de CBA.</b> Una experiencia de un minuto en el móvil: pregunta a pregunta, resultado en movimiento, informe en PDF y botón para reenviarlo a otro propietario. Se alimenta con los números reales de tu cartera por zona, tipo de piso y temporada.</li>
-        <li><b>Dentro de lo que ya tienes.</b> Va en la sección «Propietarios» de tu web y en el enlace de tu Instagram. Tus publicaciones de «¿Eres propietario?» por fin llevan a algún sitio que convierte.</li>
-        <li><b>Una versión para cada colaborador.</b> Con su nombre, su QR, su enlace y un cartel listo para imprimir (lavandería, oficina de la gestoría…).</li>
-        <li><b>El asistente de WhatsApp.</b> Responde al momento, filtra a quien no encaja (zona, licencia) y agenda la llamada contigo.</li>
-        <li><b>La ficha de cada propietario en tu móvil</b> y un panel sencillo: quién ha entrado, de qué colaborador viene y en qué punto está.</li>
-        <li><b>Tu lista de llamadas, hecha:</b> la IA localiza los posibles colaboradores de tus zonas (limpieza, lavanderías, mantenimiento, gestorías, administradores) y cada día te deja <b>3 para llamar</b>, con su ficha y lo que conviene decirle a cada uno.</li>
-        <li><b>El guion de llamada:</b> lo preparamos juntos, frase a frase, para que en dos minutos el colaborador entienda qué gana. Y el mensaje que él reenvía a sus propietarios.</li>
-        <li><b>Tu línea de llamadas con entrenador.</b> Llamas desde el móvil, con la línea del sistema. Cada llamada se graba (avisando a quien llamas) y se transcribe, y la IA te dice qué funcionó y qué pulir. <b>El guion mejora cada semana con tus llamadas reales.</b> Además, la ficha se rellena sola: con quién hablaste, qué te dijo y cuándo volver a llamar. No se te escapa ningún seguimiento.</li>
-        <li><b>El seguimiento automático</b> de los propietarios que aún no están listos.</li>
-      </ul>
-      <p class="note">Los datos de los propietarios se piden con su consentimiento y se guardan a tu nombre, cumpliendo la protección de datos. Queda fuera, y se presupuesta aparte si algún día lo quieres: campañas de anuncios, web completa o cualquier cosa que no esté en esta lista.</p>
-      <h2 style="font-size:15px;margin-top:16px">Seis semanas para tenerlo en marcha</h2>
-      <ol class="steps">
-        <li><span class="when">Semana 1</span><span class="what"><b>Tus números.</b> Me pasas los datos de tu cartera (facturación por zona, tipo de piso, temporada) y tus condiciones. Con eso el simulador calcula con datos reales.</span></li>
-        <li><span class="when">Semanas 2-3</span><span class="what"><b>Simulador, PDF y WhatsApp.</b> Te lo enseño, lo pruebas y lo ajustamos.</span></li>
-        <li><span class="when">Semana 4</span><span class="what"><b>Colaboradores, prospección y línea de llamadas.</b> Las versiones con su nombre, los QR, los carteles, el guion para presentarlo, tu lista de posibles colaboradores y tu línea de llamadas.</span></li>
-        <li><span class="when">Semana 5</span><span class="what"><b>Pruebas.</b> Lo probamos todo de punta a punta.</span></li>
-        <li><span class="when">Semana 6 · Entrega</span><span class="what"><b>En marcha.</b></span></li>
-        <li><span class="when">Cada día · ½ hora</span><span class="what"><b>Tus 3 llamadas.</b> Media hora o tres cuartos bloqueados en tu agenda: llamas desde el sistema a los 3 colaboradores que te deja, con el guion delante. <b>De aquí sale el éxito</b>: cada colaborador que se suma te trae propietarios durante meses.</span></li>
-        <li><span class="when">Cada semana</span><span class="what"><b>Pulimos juntos.</b> Con las grabaciones de la semana vemos qué frases abren puertas y cuáles no, y ajustamos el guion.</span></li>
-        <li><span class="when">Cada mes</span><span class="what"><b>Tu parte:</b> llamadas hechas, colaboradores activos, cuántos propietarios han entrado, de qué colaborador y cómo va cada uno.</span></li>
-      </ol>
-    </details>
-  </div>
+    <h2>Seis piezas, una sola idea</h2>
+    <div class="grid6">
+      <div class="tile"><span class="ic">📱</span><p><span class="k">Simulador con tu marca</span>Web, Instagram y uno por colaborador con QR</p></div>
+      <div class="tile"><span class="ic">📄</span><p><span class="k">Informe PDF</span>Que el propietario reenvía</p></div>
+      <div class="tile"><span class="ic">💬</span><p><span class="k">Asistente de WhatsApp</span>Filtra y agenda</p></div>
+      <div class="tile"><span class="ic">👤</span><p><span class="k">Ficha del propietario</span>En tu móvil</p></div>
+      <div class="tile"><span class="ic">📋</span><p><span class="k">Tu lista diaria</span>Colaboradores a llamar, con guion</p></div>
+      <div class="tile"><span class="ic">🎧</span><p><span class="k">Llamadas con entrenador IA</span>Graba con aviso y resume</p></div>
+    </div>
+    <p class="tagline">En marcha en 6 semanas.</p>
+    <a class="btn btn-sec" href="ficha-sistema-cba.pdf" download>Ver la ficha técnica completa (PDF)</a>
+  </section>
 
-  <div class="card">
+  <section>
     <div class="over">Tu parte</div>
-    <h2>Media hora al día</h2>
-    <div class="ask" style="background:var(--red-bg)"><span class="n" style="color:var(--red)">½</span><span><b>Media hora al día, bloqueada en tu agenda, para hacer 3 llamadas a posibles colaboradores</b> desde la línea del sistema, con la lista y el guion que te dejo preparados. Sin llamadas no hay red: el sistema solo no capta.</span></div>
-    <details>
-      <summary>Ver el detalle: el acuerdo</summary>
-      <div class="rule" style="background:#fff;color:var(--ink);border:1px solid var(--line)"><b style="color:var(--navy)">Un acuerdo a dos partes, por escrito.</b> Yo monto y mantengo el sistema; tú haces tus llamadas desde él. Como cada llamada queda en el registro (para pulir el guion y no perder ningún seguimiento), ese mismo registro es nuestra referencia común: la garantía vale cuando muestra tus 3 llamadas por día laborable, unas 60 al mes. Así los dos sabemos en todo momento cómo vamos.</div>
-      <p class="note">Y además: los datos de tu cartera para el simulador y contestar a los propietarios en 48 horas. Te garantizo que lleguen; cerrarlos es cosa tuya, porque depende de tus condiciones y de tu trato.</p>
-    </details>
-  </div>
+    <div class="big-card">
+      <div class="num">½ hora al día</div>
+      <div class="sub">3 llamadas a posibles colaboradores, con la lista y el guion hechos.</div>
+    </div>
+    <p>Sin llamadas no hay red. Lo dejamos en un acuerdo sencillo por escrito.</p>
+  </section>
 
-  <div class="card" style="border-left-color:var(--cta)">
-    <div class="over" style="color:var(--cta)">Antes de ver el precio</div>
-    <h2>Compruébalo tú</h2>
-    <p>Esto no es una campaña: es un sistema a medida. Antes de enseñarte mi precio, quiero que veas lo que vale. En la ficha puedes repasar, de forma más técnica, qué es exactamente lo que vamos a montar. Súbela tal cual a ChatGPT (el PDF) y pregúntale: <span class="quote">«¿Cuánto costaría montarlo en España?»</span>. Sin trampa: la ficha no lleva ningún precio.</p>
-    <a class="btn-dl" href="ficha-sistema-cba.pdf" download>Descargar la ficha del sistema (PDF)</a>
+  <section style="border-left-color:var(--cta)">
+    <div class="over" style="color:var(--cta)">Compruébalo tú</div>
+    <h2>Antes de ver mi precio</h2>
+    <p>Descarga la ficha (sin precios), súbela a ChatGPT y pregúntale cuánto costaría montarlo en España.</p>
+    <a class="btn btn-dl" href="ficha-sistema-cba.pdf" download>Descargar la ficha (PDF)</a>
 
     <details class="reveal">
       <summary>Ya lo he visto: enséñame la propuesta →</summary>
-
-      <div class="card" style="margin-top:0">
-        <div class="over">Tu inversión</div>
-        <h2>Lo hacemos a medias</h2>
-        <p>He preguntado a varias IAs: según a quién preguntes, <b>entre 20.000 y 45.000 €</b> (ChatGPT, unos 21.000-29.000 €; Claude, 35.000-45.000 €).</p>
-        <p>Yo pongo mis horas; tú pones el arranque. Y elige cómo quieres que sea tuyo:</p>
-        <div class="anchorbox two">
-          <div class="a good">
-            <div class="lbl">A medias · recomendada</div>
-            <div class="num">1.950 € <span>de arranque</span></div>
-            <p>975 € al empezar + 975 € a la entrega (en unas 6 semanas).</p>
-            <p>El sistema es mío y tú lo usas. Tú pones el arranque y yo mis horas. Me llevo el <b>20 % de lo que CBA cobre a cada propietario que entre por el sistema</b>, mientras sigamos a medias (unos 700 € al año por propietario con tus números). Todo queda registrado y lo ves igual que yo; tu cartera actual no cuenta.</p>
-            <p><b>Cada año lo revisamos juntos.</b> Si en algún momento quieres que sea tuyo, lo hablamos y te descuento lo que ya pagaste de arranque.</p>
-          </div>
-          <div class="a">
-            <div class="lbl">Tuyo</div>
-            <div class="num"><s style="font-size:15px;color:var(--muted);font-weight:600">14.900 €</s> → 9.900 € <span>una vez</span></div>
-            <p><b>Precio especial para ti.</b> Es tuyo desde el día de la entrega, sin porcentaje. El mantenimiento va aparte.</p>
-            <p>Mitad al empezar y mitad a la entrega: 4.950 € + 4.950 €.</p>
-            <p>Un tercio de lo que te dirá el mercado.</p>
-          </div>
+      <p><b>Varias IAs lo valoran entre 20.000 y 45.000 €.</b></p>
+      <div class="opts">
+        <div class="opt good">
+          <div class="lbl">Pago por resultados · recomendada</div>
+          <div class="num">1.950 €</div>
+          <p class="cond">de arranque simbólico (mitad al empezar, mitad a la entrega)</p>
+          <p>El montaje lo invierto yo y solo lo recupero si funciona: me llevo el <b>20 % de lo que te deje cada propietario nuevo</b> que entre por el sistema. Funciona como un renting: lo usas desde el primer día y, si un día lo quieres en propiedad, te descuento el arranque. Lo revisamos cada año.</p>
         </div>
-        <p class="note" style="margin-top:10px">En ambas opciones: los datos de tus propietarios y colaboradores son siempre tuyos.</p>
-        <table>
-          <tr><th>Concepto</th><th style="text-align:right">Precio</th></tr>
-          <tr><td class="k">Mantenimiento mensual<br><span class="note">Que todo siga funcionando y los <b>pequeños ajustes</b>: textos, versiones para colaboradores nuevos, actualizar tus números y tu parte mensual. Empieza con la entrega. Mes a mes y sin permanencia tras el primer año.</span></td><td class="v">180 €/mes<small>el primer año</small><small>280 €/mes desde el segundo</small></td></tr>
-          <tr><td class="k">Cambios grandes y ampliaciones<br><span class="note">Lo que no es ajustar sino construir: una pieza nueva, rehacer una parte o ampliar el sistema. <b>No entra en el mantenimiento</b>: te lo presupuesto aparte antes de hacerlo, y tú decides.</span></td><td class="v">aparte</td></tr>
-          <tr><td class="k">Herramientas<br><span class="note">WhatsApp, línea de llamadas con grabación, servidor e inteligencia artificial, <b>a coste real</b> y sin margen: entre 100 y 250 €/mes según uso.</span></td><td class="v">100-250 €/mes<small>a coste real</small></td></tr>
-        </table>
-        <p class="note">Factura <b>Seeds4Leads</b> (PowerUp Consulting LLC) como servicio de consultoría online. Importes <b>sin IVA</b>. Pagos por transferencia en euros.</p>
-      </div>
-
-      <div class="card">
-        <div class="over">La cuenta</div>
-        <h2>Un activo, no un gasto</h2>
-        <p>Tu piso de 2 habitaciones te deja unos <b>3.500 € al año</b>; la casa grande de 4 habitaciones con piscina, unos <b>7.000 €</b>.</p>
-        <div class="anchorbox">
-          <div class="a">
-            <div class="lbl">Anuncios, en el mejor caso</div>
-            <div class="num">10.500 €/año</div>
-            <p>Traen los 3 propietarios que buscas para marzo. Y ahí se para: para seguir, vuelves a pagar.</p>
-          </div>
-          <div class="a good">
-            <div class="lbl">Tu sistema, a uno al mes</div>
-            <div class="num">42.000 €/año</div>
-            <p><b>12 propietarios</b> que te dejan comisión cada año que sigan contigo. Primer año con la opción A: unos 5.000-7.000 € (1.950 + 180 × 10,5 meses + herramientas de 100-250 €/mes).</p>
-          </div>
+        <div class="opt">
+          <div class="lbl">En propiedad</div>
+          <div class="num"><s>14.900 €</s>9.900 €</div>
+          <p class="cond">precio especial para ti (mitad al empezar, mitad a la entrega)</p>
+          <p>Tuyo desde la entrega, sin porcentaje.</p>
         </div>
-        <div class="rule" style="margin-top:10px">Inmobiliaria y anuncios son <b>vivir de alquiler</b>: pagas, se acaba y vuelta a empezar. Esto es <b>comprar</b>: renta cada mes y, con cada llamada y cada colaborador, vale más.</div>
-        <details>
-          <summary>Ver la comparación completa</summary>
-          <div class="anchorbox">
-            <div class="a">
-              <div class="lbl">Lo que tenías pensado · anuncios</div>
-              <div class="num">500-600 €</div>
-              <p>2 o 3 meses, y cuando dejas de pagar, se apaga.</p>
-              <p>A desconocidos, al lado de Rentitup y Welcs.</p>
-              <p>Sin garantía. Al acabar, no te queda nada.</p>
-            </div>
-            <div class="a">
-              <div class="lbl">Inmobiliaria</div>
-              <div class="num">400 € <span style="font-size:13px">cada vez</span></div>
-              <p>Un propietario, y vuelta a empezar.</p>
-              <p>A quien vive de la compraventa y no le interesa.</p>
-              <p>Ya viste que no quisieron.</p>
-            </div>
-            <div class="a good">
-              <div class="lbl">Tu sistema · tu activo</div>
-              <div class="num">1.950 € <span style="font-size:13px">de arranque</span></div>
-              <p>Sigue captando el mes 4, el 12 y el 24.</p>
-              <p>A propietarios que llegan recomendados por alguien de confianza.</p>
-              <p>Con riesgo compartido. Y tu red, tu guion y tus datos son tuyos.</p>
-            </div>
-          </div>
-          <p class="note">Tu objetivo eran 3 propietarios para marzo: es el arranque, no el techo.</p>
-        </details>
       </div>
-
-      <div class="card guarantee">
-        <span class="badge-h">♥ Los dos arriesgamos</span>
-        <h2>Garantía: el riesgo lo compartimos</h2>
-        <p>El ritmo que buscamos es <b>un propietario al mes</b>. Si a los <b>6 meses de la entrega</b> no ha entrado ningún propietario por el sistema, y tú has hecho tus llamadas, <b>eliges tú</b>: o te devuelvo <b>la mitad de lo que pagaste por el montaje</b> y asumo yo ese riesgo, o <b>seguimos trabajando, ajustando y revisando</b> hasta que lleguen.</p>
-        <div class="ask" style="background:var(--red-bg)"><span class="n" style="color:var(--red)">½</span><span><b>Tu parte:</b> media hora al día, 3 llamadas a posibles colaboradores desde la línea del sistema.</span></div>
-        <p class="note">Las herramientas, al ser un coste real ya gastado, no entran en la devolución. Vale para las dos opciones.</p>
+      <div class="common">
+        <h3>Cada mes, en las dos opciones</h3>
+        <ul>
+          <li>Mantenimiento: <b class="nw">180 €/mes</b> (<span class="nw">280 €/mes</span> desde el 2.º año)</li>
+          <li>Herramientas a coste real: <b class="nw">100-250 €/mes</b></li>
+          <li>Cambios grandes, aparte y presupuestados antes</li>
+        </ul>
+        <p class="own">Los datos de tus propietarios y colaboradores son siempre tuyos.</p>
       </div>
+      <p class="note">Factura Seeds4Leads (PowerUp Consulting LLC) · consultoría online · importes sin IVA.</p>
     </details>
-  </div>
+  </section>
 
-  <div class="card" style="border-left-color:var(--green)">
-    <div class="over" style="color:var(--green)">Cómo arrancamos</div>
-    <h2>Tres pasos, sin prisa</h2>
-    <div class="ask"><span class="n">1</span><span><b>Cuando lo decidas, dime cuál de las dos</b> y te mando la factura de arranque con los datos para la transferencia.</span></div>
-    <div class="ask"><span class="n">2</span><span><b>Pásame tus números</b>: facturación de tus pisos por zona y tipo, y tus condiciones con el propietario. Me basta con un Excel o con una charla de media hora.</span></div>
-    <div class="ask"><span class="n">3</span><span><b>Bloquea tu media hora diaria</b> en la agenda. Y piensa en los primeros colaboradores: la gente de limpieza, mantenimiento o gestoría con la que ya trabajas. Con ellos empiezan tus llamadas.</span></div>
-  </div>
+  <section>
+    <div class="over">La cuenta</div>
+    <h2>Anuncios o sistema</h2>
+    <div class="chart">
+      <div class="col"><div class="val">500-600 €</div><div class="bar" style="height:14%"></div><div class="cap">Anuncios: 2-3 meses y, al dejar de pagar, se apaga</div></div>
+      <div class="col good"><div class="val"><span class="nw">42.000 €</span><br><span style="font-size:.6em">al año</span></div><div class="bar" style="height:58%"></div><div class="cap">Tu sistema: 12 propietarios de comisión, cada año</div></div>
+    </div>
+    <p class="note">A un propietario al mes. Base: piso de 2 habitaciones, unos 3.500 €/año para CBA; casa grande, unos 7.000 €.</p>
+    <div class="rule">Los anuncios son <b>alquilar</b>; esto es <b>comprar</b>.</div>
+  </section>
 
-  <div class="card">
-    <div class="over">Opcional</div>
-    <h2>Y si funciona, también puede ser negocio para ti</h2>
-    <p>Si conoces otras gestoras o empresas a las que les pueda servir este sistema, u otro parecido, y acaban trabajando conmigo, <b>te llevas el 20 % del montaje</b>.</p>
-  </div>
+  <section class="guar">
+    <div class="over" style="color:var(--red)">Garantía</div>
+    <h2>Si no entra nadie, no pierdes todo</h2>
+    <p>Si a los 6 meses de la entrega no ha entrado ningún propietario y has hecho tus llamadas, eliges: te devuelvo la mitad del montaje o seguimos trabajando hasta que lleguen.</p>
+  </section>
+
+  <section style="border-left-color:var(--green)">
+    <div class="over" style="color:var(--green)">Opcional</div>
+    <h2>Y también puede ser negocio para ti</h2>
+    <p>Si me traes otras gestoras o empresas a las que les sirva este sistema u otro parecido, te llevas el 20 % del montaje.</p>
+  </section>
 
   <div class="cta">
-    <b>¿Lo hablamos?</b>
-    <p>Míratelo con calma, compruébalo con ChatGPT si quieres, y lo comentamos por WhatsApp o en una llamada, cuando te vaya bien. Sin prisa.</p>
+    <h2>¿Lo hablamos?</h2>
+    <p>Míratelo con calma y lo comentamos por WhatsApp o en una llamada, cuando te vaya bien.</p>
     <a class="btn" href="https://wa.me/34606551362?text=Hola%20Xavi%2C%20he%20visto%20la%20propuesta%20del%20sistema%20para%20CBA" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
-    <div class="by"><b>Xavi Riera</b><span>Human·ia · Tecnolog·IA con Alma</span></div>
+    <div class="by"><b>Xavi Riera</b> Human·ia</div>
   </div>
 
   <div class="foot">
     <div class="fgrad"></div>
     <div class="fbrand">Human·ia<span class="dot">.</span></div>
-    <div class="ftag">Tecnolog·IA con Alma</div>
-    <div class="fpillars"><span>Crecer</span><i></i><span>Conectar</span><i></i><span>Evolucionar</span></div>
-    <div class="fmeta">Xavi Riera · soy@xaviriera.com · Propuesta para Alex · CBA Costa&nbsp;Brava ·&nbsp;diciembre&nbsp;2026</div>
+    <div class="fpillars">Crecer · Conectar · Evolucionar</div>
+    <div class="fmeta">Xavi Riera · soy@xaviriera.com · Propuesta para Alex · CBA Costa&nbsp;Brava · diciembre&nbsp;2026</div>
   </div>
 </body>
 </html>
