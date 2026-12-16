@@ -182,6 +182,25 @@
   details.reveal[open]>summary{margin-bottom:14px}
   .btn-dl{display:inline-block;margin-top:6px;background:var(--navy);color:#fff;font-weight:800;font-size:14px;padding:12px 22px;border-radius:999px;text-decoration:none}
   .anchorbox.two .a .num span{font-size:13px}
+  .check{background:linear-gradient(160deg,#F1F5FC,#E8EFFA);border:1px solid #C3D3EC;border-left:5px solid var(--cta);border-radius:14px;padding:26px 26px 28px;margin:22px 0;box-shadow:0 4px 18px rgba(27,58,92,.10);break-inside:avoid}
+  .check .over{color:var(--cta)} .check .over::before{background:var(--cta)}
+  .check h2{font-size:21px;font-weight:800;color:var(--navy);margin:2px 0 10px;line-height:1.25}
+  .check p{margin:0 0 14px;font-size:13px}
+  .csteps{display:flex;gap:12px;margin:14px 0 20px}
+  .csteps>div{flex:1 1 0;min-width:0;background:#fff;border-radius:10px;padding:13px 14px;font-size:12.5px;line-height:1.45;box-shadow:0 1px 6px rgba(11,27,46,.08)}
+  .csteps .n{display:inline-block;width:28px;height:28px;line-height:28px;text-align:center;border-radius:50%;background:var(--cta);color:#fff;font-weight:800;font-size:13px;margin-bottom:7px}
+  .csteps b{display:block;color:var(--navy);margin-bottom:3px}
+  .check .btn-dl{display:block;text-align:center;background:var(--cta);font-size:15px;padding:15px 22px;margin-top:0}
+  .pwho{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 12px}
+  .pwho span{background:#fff;border:1px solid #C9D9F0;border-radius:999px;padding:5px 12px;font-size:11.5px;font-weight:700;color:var(--navy)}
+  .pwhol{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-top:12px}
+  .pnums{display:flex;gap:10px;margin:14px 0 8px}
+  .pnums>div{flex:1 1 0;min-width:0;background:#fff;border-radius:12px;padding:14px 10px;text-align:center;box-shadow:0 1px 6px rgba(11,27,46,.08)}
+  .pnums .e{font-size:11.5px;font-weight:700;color:var(--muted)}
+  .pnums .big{font-size:28px;font-weight:800;color:var(--green);line-height:1.2;white-space:nowrap}
+  .partner .over{color:var(--green)} .partner .over::before{background:var(--green)}
+  .partner .pin{margin:0 0 6px;font-size:13px}
+  .partner .pfoot{margin:10px 0 0;font-size:12.5px;text-align:center}
 
   @media(max-width:640px){
     body{padding:16px 13px 30px}
@@ -200,7 +219,8 @@
     .who td.k{width:auto;padding-bottom:0}
     .steps li{flex-direction:column;gap:3px}
     .steps .when{flex:none}
-    .sim-wrap,.anchorbox,.story,.cols,.two2,.psteps{flex-direction:column}
+    .sim-wrap,.anchorbox,.story,.cols,.two2,.psteps,.csteps,.pnums{flex-direction:column}
+    .check{padding:20px 16px 22px}.check h2{font-size:19px}
     .tiles{grid-template-columns:1fr}
     .sim,.story .sim{flex:none;width:100%;max-width:320px;margin:0 auto}
     .story .step{margin-top:8px}
@@ -299,7 +319,7 @@
 
     <ol class="steps">
       <li><span class="when">1 · Se lo enseñan</span><span class="what">El colaborador le pasa su enlace o su QR.</span></li>
-      <li><span class="when">2 · La cuenta</span><span class="what">Se hace la cuenta en un minuto.</span></li>
+      <li><span class="when">2 · Su situación</span><span class="what">En un minuto ve cómo está su piso y cuánto podría mejorar.</span></li>
       <li><span class="when">3 · Te escribe</span><span class="what">Te escribe por WhatsApp y el asistente le da hora contigo.</span></li>
       <li><span class="when">4 · Tú cierras</span><span class="what">Te llega su ficha al móvil y tú cierras.</span></li>
     </ol>
@@ -345,15 +365,20 @@
     <div class="ask" style="background:var(--red-bg)"><span class="n" style="color:var(--red)">½</span><span><b>½ hora al día, bloqueada en tu agenda: 3 llamadas a posibles colaboradores</b> desde la línea del sistema, con la lista y el guion hechos. De aquí sale el éxito: cada colaborador que se suma te trae propietarios durante meses.</span></div>
   </div>
 
-  <div class="card" style="border-left-color:var(--cta)">
-    <div class="over" style="color:var(--cta)">Compruébalo</div>
-    <h2>Compruébalo tú</h2>
-    <p>Esto no es una campaña: es un sistema a medida. En la ficha puedes repasar, de forma más técnica, qué es exactamente lo que vamos a montar. Súbela tal cual a ChatGPT (el PDF) y pregúntale: <span class="quote">«¿Cuánto costaría montarlo en España?»</span>.</p>
+  <div class="check">
+    <div class="over">Antes de ver mi precio</div>
+    <h2>Compruébalo tú mismo en el mercado</h2>
+    <p>Esto no es una campaña: es un sistema a medida, y quiero que sepas lo que vale antes de ver lo que te propongo. En la ficha tienes, de forma más técnica, exactamente lo que voy a montar. No lleva ningún precio.</p>
+    <div class="csteps">
+      <div><span class="n">1</span><b>Descarga la ficha</b></div>
+      <div><span class="n">2</span><b>Súbela a ChatGPT, Claude o Gemini</b>y pregúntale: <span class="quote">«¿Cuánto costaría montar esto en España?»</span></div>
+      <div><span class="n">3</span><b>Vuelve aquí</b>y mira mi propuesta.</div>
+    </div>
     <a class="btn-dl" href="ficha-sistema-cba.pdf" download>Descargar la ficha del sistema (PDF)</a>
   </div>
 
   <details class="reveal">
-    <summary>Ya lo he visto: ver la propuestaYa lo he visto: enséñame la propuesta →nbsp;→</summary>
+    <summary>Ya lo he visto: ver la propuesta &rarr;</summary>
 
     <div class="card" style="margin-top:0">
       <div class="over">Tu inversión</div>
@@ -429,14 +454,23 @@
   </details>
 
   <div class="partner">
-    <div class="ic">🤝</div>
-    <h2>Programa de partner Human·ia</h2>
+    <div class="over">Una oportunidad para ti</div>
+    <h2>🤝 Programa de partner Human·ia</h2>
+    <p class="pin">Tú conoces a mucha gente del sector. Si este sistema te funciona, también puede funcionarle a otros, y ahí puedes ganar tú.</p>
+    <div class="pwhol">A quién se lo puedes presentar</div>
+    <div class="pwho"><span>🏖️ Gestoras de alquiler vacacional (de otras zonas)</span><span>🏢 Inmobiliarias</span><span>📑 Gestorías</span><span>🔑 Administradores de fincas</span><span>💼 Despachos y empresas que quieran IA</span></div>
     <div class="psteps">
-      <div><span class="n">1</span><br>Conoces una gestora, inmobiliaria o empresa a la que le iría bien un sistema así, u otro con IA.</div>
-      <div><span class="n">2</span><br>Me la presentas y contrata su montaje.</div>
+      <div><span class="n">1</span><br>Me presentas a una empresa a la que le iría bien un sistema así, u otro con IA.</div>
+      <div><span class="n">2</span><br>Contrata su montaje conmigo.</div>
       <div class="last"><span class="n">3</span><br><b>Te llevas el 15 % del montaje.</b></div>
     </div>
-    <p style="text-align:center;margin:14px 0 0"><span style="display:block;font-size:13px;color:var(--muted)">Por ejemplo, un montaje de 10.000 €</span><span style="font-size:34px;font-weight:800;color:var(--navy)">1.500 €</span> <span style="font-weight:700">para ti</span></p>
+    <div class="pwhol">Ejemplo con montajes de 10.000 €</div>
+    <div class="pnums">
+      <div><div class="e">1 empresa</div><div class="big">1.500 €</div></div>
+      <div><div class="e">3 empresas</div><div class="big">4.500 €</div></div>
+      <div><div class="e">5 empresas</div><div class="big">7.500 €</div></div>
+    </div>
+    <p class="pfoot"><b>Sin límite:</b> cada empresa que me presentes y contrate, te llevas el 15 % de su montaje. Tú solo presentas; yo vendo, monto y mantengo.</p>
   </div>
 
   <div class="cta">
