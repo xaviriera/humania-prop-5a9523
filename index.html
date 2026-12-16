@@ -104,6 +104,30 @@
   .sim .ghost{display:block;text-align:center;background:#fff;border:1px solid var(--cba);color:var(--cba);font-weight:700;border-radius:8px;padding:7px;font-size:11px;margin-top:6px}
   .tagmini{display:inline-block;font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
 
+  .lnk{display:inline-block;margin:0 6px 4px 0;padding:6px 13px;border:1px solid var(--cta);border-radius:999px;color:var(--cta);font-weight:700;font-size:11.5px;text-decoration:none}
+  .cols{display:flex;gap:10px;margin:10px 0 4px}
+  .cols>div{flex:1 1 0;min-width:0;border:1px solid var(--line);border-radius:9px;padding:11px 12px;background:#FAFCFE;font-size:12px}
+  .cols>div.good{border-color:var(--green);background:var(--green-bg)}
+  .cols .lbl{font-size:9.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+  .cols .num{font-size:15px;font-weight:800;color:var(--navy);margin:3px 0 5px;line-height:1.25}
+  .cols p{margin:3px 0}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+  .tile{border:1px solid var(--line);border-radius:10px;padding:12px 13px;background:#fff;font-size:12px;line-height:1.5}
+  .tile .ic{font-size:22px;line-height:1}
+  .tile h3{font-size:13.5px;font-weight:800;color:var(--navy);margin:5px 0 6px}
+  .tile .see,.tile .gain{display:block;margin:3px 0}
+  .tile .see b{color:var(--blue)} .tile .gain b{color:var(--green)}
+  .two2{display:flex;gap:10px;margin:10px 0}
+  .two2>div{flex:1 1 0;border-radius:10px;padding:12px 14px;background:#FAFCFE;border:1px solid var(--line);font-size:12.5px}
+  .two2 .ic{font-size:20px}
+  .two2 h3{margin:4px 0 6px;font-size:14px;color:var(--navy);font-weight:800}
+  .partner{background:linear-gradient(135deg,#EEF4FF,#E9F6EE);border:1px solid #C9D9F0;border-radius:14px;padding:18px 20px;margin:16px 0;break-inside:avoid}
+  .partner .ic{font-size:26px}
+  .partner h2{font-size:18px;font-weight:800;color:var(--navy);margin:4px 0 10px}
+  .psteps{display:flex;gap:10px;margin:10px 0}
+  .psteps>div{flex:1 1 0;min-width:0;background:#fff;border-radius:10px;padding:11px 12px;font-size:12px;line-height:1.45;box-shadow:0 1px 5px rgba(11,27,46,.08)}
+  .psteps .n{display:inline-block;width:24px;height:24px;line-height:24px;text-align:center;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:12px;margin-bottom:6px}
+  .psteps .last .n{background:var(--green)}
   /* Partners */
   .who td.k{width:34%}
 
@@ -176,7 +200,8 @@
     .who td.k{width:auto;padding-bottom:0}
     .steps li{flex-direction:column;gap:3px}
     .steps .when{flex:none}
-    .sim-wrap,.anchorbox,.story{flex-direction:column}
+    .sim-wrap,.anchorbox,.story,.cols,.two2,.psteps{flex-direction:column}
+    .tiles{grid-template-columns:1fr}
     .sim,.story .sim{flex:none;width:100%;max-width:320px;margin:0 auto}
     .story .step{margin-top:8px}
   }
@@ -197,21 +222,23 @@
 
   <h1>Alex, un sistema para que los propietarios vengan a CBA</h1>
   <p class="lead">Hola Alex,</p>
-  <p>De tus audios me quedo con una cosa: <b>fuiste a las inmobiliarias y les ofreciste 400 € por cada propietario que te pasaran, y no quisieron.</b> Tenías razón en la idea y te equivocaste de puerta: la inmobiliaria vive de vender pisos, y a tus propietarios los conoce quien entra en sus pisos.</p>
-  <p>Aquí tienes a quién me refiero, el sistema que te monto para llegar a ellos y cómo lo hacemos a medias: yo pongo mis horas, tú pones un arranque, y lo paga lo que ganes con él.</p>
+  <p>De tus audios me quedo con una cosa: <b>fuiste a las inmobiliarias y les ofreciste 400 € por cada propietario que te pasaran, y no te hicieron mucho caso.</b> Tenías razón en la idea y te equivocaste de puerta: la inmobiliaria vive de vender pisos, y a tus propietarios los conoce quien entra en sus pisos.</p>
+  <p>Aquí tienes a quién me refiero y el sistema que te monto para llegar a ellos.</p>
 
   <div class="card">
     <div class="over">Lo que pasa hoy</div>
     <h2>Todos gritan lo mismo en Instagram</h2>
-    <p>Rentitup, Welcs y compañía ya anuncian lo mismo a propietarios: <span class="quote">«no lo gestiones tú»</span>. En sus comentarios, gente que no encaja, desconfianza y algún <span class="quote">«voltors»</span>. Y tú, compitiendo con quien tiene más presupuesto.</p>
+    <p>Me pasaste dos anuncios de Instagram, de Rentitup y de Welcs.</p>
+    <p><a class="lnk" href="https://www.instagram.com/p/Debea_nMq1d/" target="_blank" rel="noopener">Ver anuncio 1</a> <a class="lnk" href="https://www.instagram.com/p/DfsBpmnAQdk/" target="_blank" rel="noopener">Ver anuncio 2</a></p>
+    <p>Los dos dicen lo mismo a los propietarios: <span class="quote">«no lo gestiones tú»</span>. Y en los comentarios: gente que no encaja, desconfianza y hasta algún «voltors». Con anuncios compites con quien tiene más presupuesto, hablando a desconocidos que desconfían.</p>
     <div class="rule">Un propietario no le confía su piso a un anuncio. Se lo confía a <b>alguien que le recomienda una persona de confianza</b>, y después de <b>ver con sus números</b> que gana más.</div>
   </div>
 
   <div class="card">
-    <div class="over">La película</div>
-    <h2>Un regalo útil y quien lo reparte</h2>
+    <div class="over">La estrategia diferente</div>
+    <h2>Una herramienta que el propietario quiere usar, en manos de quien ya entra en su piso</h2>
     <p><b>1 · El regalo: «¿Le estás sacando todo el rendimiento a tu piso?»</b> Una experiencia de un minuto en el móvil, una pregunta por pantalla. Al final ve lo que gana hoy frente a lo que podría ganar con CBA, mes a mes y en euros al año.</p>
-    <p>Los números salen <b>de tu cartera real</b> (Santa Mónica, Kalm y Cala Morisca en Tossa; Faro, Fenals Beach y Vela en Lloret; tus casas del Empordà y Barcelona), no de una media de internet. Y lleva tu sello: <b>el premio Traveller Review Award 2025 de Booking</b>.</p>
+    <p>Los números salen <b>de tu cartera real</b>, no de una media de internet, y lleva tu sello: <b>el Traveller Review Award 2025 de Booking</b>.</p>
 
     <div class="story">
       <div>
@@ -270,205 +297,151 @@
     <div class="rule" style="text-align:center;font-size:14px">«¿Estás seguro de que le estás sacando <b>todo el rendimiento</b> a tu piso? Mira esto.»</div>
     <p style="margin-top:10px">Nadie llama en frío: <b>es el propietario quien pide hablar contigo</b>.</p>
 
-    <details>
-      <summary>Ver el detalle: cómo funciona, paso a paso</summary>
-      <ol class="steps">
-        <li><span class="when">1 · Se lo enseñan</span><span class="what">La limpiadora, el gestor o el administrador le hace la pregunta y le pasa su enlace o su QR.</span></li>
-        <li><span class="when">2 · Se hace la cuenta</span><span class="what">El propietario rellena el simulador en un minuto y <b>ve la diferencia</b> entre lo que gana y lo que podría ganar.</span></li>
-        <li><span class="when">3 · Te escribe</span><span class="what">Pulsa el botón de WhatsApp. Un asistente le responde al momento, confirma zona, licencia y situación, y <b>le ofrece hora para hablar contigo</b>.</span></li>
-        <li><span class="when">4 · Te llega la ficha</span><span class="what">Recibes en el móvil quién es, su piso, sus números, de qué colaborador viene y qué le preocupa. Llamas sabiendo lo que vas a decir.</span></li>
-        <li><span class="when">5 · Tú cierras</span><span class="what">Hablas con él y decides. El sistema apunta en qué punto está cada propietario.</span></li>
-        <li><span class="when">6 · Seguimiento</span><span class="what">Si aún no está listo, el sistema le escribe una vez al mes con algo útil (precios de la temporada en su zona, novedades sobre las licencias) hasta que lo esté.</span></li>
-      </ol>
-      <div class="rule">La IA calcula, filtra y prepara; <b>tú hablas con las personas y decides</b>. Tu tiempo va a los propietarios que ya quieren hablar contigo.</div>
-    </details>
+    <ol class="steps">
+      <li><span class="when">1 · Se lo enseñan</span><span class="what">El colaborador le pasa su enlace o su QR.</span></li>
+      <li><span class="when">2 · La cuenta</span><span class="what">Se hace la cuenta en un minuto.</span></li>
+      <li><span class="when">3 · Te escribe</span><span class="what">Te escribe por WhatsApp y el asistente le da hora contigo.</span></li>
+      <li><span class="when">4 · Tú cierras</span><span class="what">Te llega su ficha al móvil y tú cierras.</span></li>
+    </ol>
+    <div class="rule">La IA calcula, filtra y prepara; <b>tú hablas con las personas y decides</b>.</div>
   </div>
 
   <div class="card">
     <div class="over">Tus colaboradores</div>
     <h2>A quién se lo das y por qué les interesa</h2>
-    <p>Hoy esa gente ve a las gestoras como una amenaza. Tú les das la vuelta. Por pasar un enlace, cada colaborador gana tres cosas:</p>
+    <p>Hoy la limpiadora, el de mantenimiento o la gestoría ven a las gestoras de alquiler vacacional como una amenaza: si el propietario delega, temen perder el trabajo. Tú les das la vuelta: <b>con CBA no lo pierden, ganan más.</b> Por pasar un enlace, cada colaborador gana tres cosas:</p>
     <div class="ask"><span class="n">€</span><span><b>150 € por cada propietario que firme contigo.</b> El sistema apunta quién trajo a quién y te avisa cuando toca pagar. La cifra la fijas tú.</span></div>
     <div class="ask"><span class="n">+</span><span><b>Más trabajo:</b> siguen en ese piso y les pasas trabajo de tus otros pisos.</span></div>
     <div class="ask"><span class="n">♥</span><span><b>Tu confianza:</b> pasan a ser tu equipo de referencia en su zona.</span></div>
-    <details>
-      <summary>Ver el detalle: qué ve y qué gana cada tipo de colaborador</summary>
-      <p class="note">Las cuentas: aun pagando 150 € al colaborador, cada propietario te cuesta menos de la mitad de los 400 € que ofrecías a las inmobiliarias.</p>
-      <table class="who">
-        <tr><th>Quién</th><th>Qué ve</th><th>Qué gana además</th></tr>
-        <tr><td class="k">Limpieza</td><td>Al propietario que lo hace todo solo y va desbordado</td><td>Conserva el piso y recibe más pisos tuyos</td></tr>
-        <tr><td class="k">Lavanderías y mantenimiento</td><td>Las incidencias y las prisas de cada cambio de huésped</td><td>Trabajo fijo de toda tu cartera</td></tr>
-        <tr><td class="k">Gestorías</td><td>Quién tiene licencia y cuánto factura (le llevan la renta y la tasa turística)</td><td>Cada propietario nuevo tuyo necesita gestor: se lo pasas</td></tr>
-        <tr><td class="k">Administradores de fincas</td><td>Las quejas de vecinos por los pisos turísticos</td><td>Menos problemas en el edificio: tú pones normas y controlas a los huéspedes</td></tr>
-      </table>
-    </details>
+    <div class="tiles">
+      <div class="tile"><div class="ic">🧹</div><h3>Limpieza</h3><span class="see"><b>Qué ve:</b> al propietario que lo hace todo solo y va desbordado.</span><span class="gain"><b>Qué gana:</b> conserva el piso y recibe más pisos tuyos.</span></div>
+      <div class="tile"><div class="ic">🔧</div><h3>Lavanderías y mantenimiento</h3><span class="see"><b>Qué ve:</b> las incidencias y las prisas de cada cambio de huésped.</span><span class="gain"><b>Qué gana:</b> trabajo fijo de toda tu cartera.</span></div>
+      <div class="tile"><div class="ic">📒</div><h3>Gestorías</h3><span class="see"><b>Qué ve:</b> quién tiene licencia y cuánto factura; le llevan la renta y la tasa turística.</span><span class="gain"><b>Qué gana:</b> cada propietario nuevo tuyo necesita gestor: se lo pasas.</span></div>
+      <div class="tile"><div class="ic">🏢</div><h3>Administradores de fincas</h3><span class="see"><b>Qué ve:</b> las quejas de vecinos por los pisos turísticos.</span><span class="gain"><b>Qué gana:</b> menos problemas en el edificio: tú pones normas y controlas a los huéspedes.</span></div>
+    </div>
+    <p class="note">Las cuentas: aun pagando 150 € al colaborador, cada propietario te cuesta menos de la mitad de los 400 € que ofrecías a las inmobiliarias.</p>
   </div>
 
   <div class="card">
     <div class="over">Lo que te monto</div>
     <h2>Un sistema que trabaja para ti y no se apaga</h2>
+    <p>Ocho piezas, que encajan entre sí:</p>
     <ul>
-      <li><b>El simulador con la imagen de CBA,</b> en tu web y en tu Instagram, y una versión para cada colaborador (nombre, QR, enlace y cartel).</li>
-      <li><b>El informe en PDF</b> personal, que el propietario puede reenviar.</li>
-      <li><b>El asistente de WhatsApp:</b> responde al momento, filtra y agenda la llamada contigo.</li>
-      <li><b>La ficha de cada propietario en tu móvil</b> y un panel sencillo.</li>
-      <li><b>Tu lista diaria de 3 llamadas,</b> con la ficha de cada colaborador.</li>
-      <li><b>El guion de llamada,</b> preparado juntos y pulido cada semana.</li>
-      <li><b>Tu línea de llamadas con entrenador:</b> grabación con aviso, resumen y ficha rellena sola.</li>
-      <li><b>El seguimiento automático</b> de los propietarios que aún no están listos.</li>
+      <li><b>El simulador con la imagen de CBA:</b> en tu web («Propietarios») y en el enlace de tu Instagram, más una versión por colaborador con su nombre, QR, enlace y cartel.</li>
+      <li><b>El informe en PDF:</b> personal para cada propietario, y lo reenvía.</li>
+      <li><b>El asistente de WhatsApp:</b> responde al momento, filtra (zona, licencia) y agenda la llamada contigo.</li>
+      <li><b>La ficha de cada propietario</b> en tu móvil y un panel: de qué colaborador viene y en qué punto está.</li>
+      <li><b>La IA localiza los posibles colaboradores</b> de tus zonas y cada día te deja 3 para llamar, con su ficha.</li>
+      <li><b>El guion de llamada:</b> preparado juntos, frase a frase.</li>
+      <li><b>Tu línea de llamadas:</b> graba avisando a quien llamas, transcribe, rellena la ficha sola y con ellas pulimos el guion cada semana.</li>
+      <li><b>El seguimiento mensual:</b> algo útil para quien aún no está listo.</li>
     </ul>
-    <details>
-      <summary>Ver el detalle: el texto completo y el plan de 6 semanas</summary>
-      <ul>
-        <li><b>El simulador interactivo, con la imagen de CBA.</b> Una experiencia de un minuto en el móvil: pregunta a pregunta, resultado en movimiento, informe en PDF y botón para reenviarlo a otro propietario. Se alimenta con los números reales de tu cartera por zona, tipo de piso y temporada.</li>
-        <li><b>Dentro de lo que ya tienes.</b> Va en la sección «Propietarios» de tu web y en el enlace de tu Instagram. Tus publicaciones de «¿Eres propietario?» por fin llevan a algún sitio que convierte.</li>
-        <li><b>Una versión para cada colaborador.</b> Con su nombre, su QR, su enlace y un cartel listo para imprimir (lavandería, oficina de la gestoría…).</li>
-        <li><b>El asistente de WhatsApp.</b> Responde al momento, filtra a quien no encaja (zona, licencia) y agenda la llamada contigo.</li>
-        <li><b>La ficha de cada propietario en tu móvil</b> y un panel sencillo: quién ha entrado, de qué colaborador viene y en qué punto está.</li>
-        <li><b>Tu lista de llamadas, hecha:</b> la IA localiza los posibles colaboradores de tus zonas (limpieza, lavanderías, mantenimiento, gestorías, administradores) y cada día te deja <b>3 para llamar</b>, con su ficha y lo que conviene decirle a cada uno.</li>
-        <li><b>El guion de llamada:</b> lo preparamos juntos, frase a frase, para que en dos minutos el colaborador entienda qué gana. Y el mensaje que él reenvía a sus propietarios.</li>
-        <li><b>Tu línea de llamadas con entrenador.</b> Llamas desde el móvil, con la línea del sistema. Cada llamada se graba (avisando a quien llamas) y se transcribe, y la IA te dice qué funcionó y qué pulir. <b>El guion mejora cada semana con tus llamadas reales.</b> Además, la ficha se rellena sola: con quién hablaste, qué te dijo y cuándo volver a llamar. No se te escapa ningún seguimiento.</li>
-        <li><b>El seguimiento automático</b> de los propietarios que aún no están listos.</li>
-      </ul>
-      <p class="note">Los datos de los propietarios se piden con su consentimiento y se guardan a tu nombre, cumpliendo la protección de datos. Queda fuera, y se presupuesta aparte si algún día lo quieres: campañas de anuncios, web completa o cualquier cosa que no esté en esta lista.</p>
-      <h2 style="font-size:15px;margin-top:16px">Seis semanas para tenerlo en marcha</h2>
-      <ol class="steps">
-        <li><span class="when">Semana 1</span><span class="what"><b>Tus números.</b> Me pasas los datos de tu cartera (facturación por zona, tipo de piso, temporada) y tus condiciones. Con eso el simulador calcula con datos reales.</span></li>
-        <li><span class="when">Semanas 2-3</span><span class="what"><b>Simulador, PDF y WhatsApp.</b> Te lo enseño, lo pruebas y lo ajustamos.</span></li>
-        <li><span class="when">Semana 4</span><span class="what"><b>Colaboradores, prospección y línea de llamadas.</b> Las versiones con su nombre, los QR, los carteles, el guion para presentarlo, tu lista de posibles colaboradores y tu línea de llamadas.</span></li>
-        <li><span class="when">Semana 5</span><span class="what"><b>Pruebas.</b> Lo probamos todo de punta a punta.</span></li>
-        <li><span class="when">Semana 6 · Entrega</span><span class="what"><b>En marcha.</b></span></li>
-        <li><span class="when">Cada día · ½ hora</span><span class="what"><b>Tus 3 llamadas.</b> Media hora o tres cuartos bloqueados en tu agenda: llamas desde el sistema a los 3 colaboradores que te deja, con el guion delante. <b>De aquí sale el éxito</b>: cada colaborador que se suma te trae propietarios durante meses.</span></li>
-        <li><span class="when">Cada semana</span><span class="what"><b>Pulimos juntos.</b> Con las grabaciones de la semana vemos qué frases abren puertas y cuáles no, y ajustamos el guion.</span></li>
-        <li><span class="when">Cada mes</span><span class="what"><b>Tu parte:</b> llamadas hechas, colaboradores activos, cuántos propietarios han entrado, de qué colaborador y cómo va cada uno.</span></li>
-      </ol>
-    </details>
+    <p class="note">En marcha en 6 semanas. Todo el detalle técnico, en la ficha (PDF).</p>
   </div>
 
   <div class="card">
     <div class="over">Tu parte</div>
     <h2>Media hora al día</h2>
-    <div class="ask" style="background:var(--red-bg)"><span class="n" style="color:var(--red)">½</span><span><b>Media hora al día, bloqueada en tu agenda, para hacer 3 llamadas a posibles colaboradores</b> desde la línea del sistema, con la lista y el guion que te dejo preparados. Sin llamadas no hay red: el sistema solo no capta.</span></div>
-    <details>
-      <summary>Ver el detalle: el acuerdo</summary>
-      <div class="rule" style="background:#fff;color:var(--ink);border:1px solid var(--line)"><b style="color:var(--navy)">Un acuerdo a dos partes, por escrito.</b> Yo monto y mantengo el sistema; tú haces tus llamadas desde él. Como cada llamada queda en el registro (para pulir el guion y no perder ningún seguimiento), ese mismo registro es nuestra referencia común: la garantía vale cuando muestra tus 3 llamadas por día laborable, unas 60 al mes. Así los dos sabemos en todo momento cómo vamos.</div>
-      <p class="note">Y además: los datos de tu cartera para el simulador y contestar a los propietarios en 48 horas. Te garantizo que lleguen; cerrarlos es cosa tuya, porque depende de tus condiciones y de tu trato.</p>
-    </details>
+    <div class="ask" style="background:var(--red-bg)"><span class="n" style="color:var(--red)">½</span><span><b>½ hora al día, bloqueada en tu agenda: 3 llamadas a posibles colaboradores</b> desde la línea del sistema, con la lista y el guion hechos. De aquí sale el éxito: cada colaborador que se suma te trae propietarios durante meses.</span></div>
   </div>
 
   <div class="card" style="border-left-color:var(--cta)">
-    <div class="over" style="color:var(--cta)">Antes de ver el precio</div>
+    <div class="over" style="color:var(--cta)">Compruébalo</div>
     <h2>Compruébalo tú</h2>
-    <p>Esto no es una campaña: es un sistema a medida. Antes de enseñarte mi precio, quiero que veas lo que vale. En la ficha puedes repasar, de forma más técnica, qué es exactamente lo que vamos a montar. Súbela tal cual a ChatGPT (el PDF) y pregúntale: <span class="quote">«¿Cuánto costaría montarlo en España?»</span>. Sin trampa: la ficha no lleva ningún precio.</p>
+    <p>Esto no es una campaña: es un sistema a medida. En la ficha puedes repasar, de forma más técnica, qué es exactamente lo que vamos a montar. Súbela tal cual a ChatGPT (el PDF) y pregúntale: <span class="quote">«¿Cuánto costaría montarlo en España?»</span>.</p>
     <a class="btn-dl" href="ficha-sistema-cba.pdf" download>Descargar la ficha del sistema (PDF)</a>
-
-    <details class="reveal">
-      <summary>Ya lo he visto: enséñame la propuesta →</summary>
-
-      <div class="card" style="margin-top:0">
-        <div class="over">Tu inversión</div>
-        <h2>Lo hacemos a medias</h2>
-        <p>He preguntado a varias IAs: según a quién preguntes, <b>entre 20.000 y 45.000 €</b> (ChatGPT, unos 21.000-29.000 €; Claude, 35.000-45.000 €).</p>
-        <p>Yo pongo mis horas; tú pones el arranque. Y elige cómo quieres que sea tuyo:</p>
-        <div class="anchorbox two">
-          <div class="a good">
-            <div class="lbl">A medias · recomendada</div>
-            <div class="num">1.950 € <span>de arranque</span></div>
-            <p>975 € al empezar + 975 € a la entrega (en unas 6 semanas).</p>
-            <p>El sistema es mío y tú lo usas. Tú pones el arranque y yo mis horas. Me llevo el <b>20 % de lo que CBA cobre a cada propietario que entre por el sistema</b>, mientras sigamos a medias (unos 700 € al año por propietario con tus números). Todo queda registrado y lo ves igual que yo; tu cartera actual no cuenta.</p>
-            <p><b>Cada año lo revisamos juntos.</b> Si en algún momento quieres que sea tuyo, lo hablamos y te descuento lo que ya pagaste de arranque.</p>
-          </div>
-          <div class="a">
-            <div class="lbl">Tuyo</div>
-            <div class="num"><s style="font-size:15px;color:var(--muted);font-weight:600">14.900 €</s> → 9.900 € <span>una vez</span></div>
-            <p><b>Precio especial para ti.</b> Es tuyo desde el día de la entrega, sin porcentaje. El mantenimiento va aparte.</p>
-            <p>Mitad al empezar y mitad a la entrega: 4.950 € + 4.950 €.</p>
-            <p>Un tercio de lo que te dirá el mercado.</p>
-          </div>
-        </div>
-        <p class="note" style="margin-top:10px">En ambas opciones: los datos de tus propietarios y colaboradores son siempre tuyos.</p>
-        <table>
-          <tr><th>Concepto</th><th style="text-align:right">Precio</th></tr>
-          <tr><td class="k">Mantenimiento mensual<br><span class="note">Que todo siga funcionando y los <b>pequeños ajustes</b>: textos, versiones para colaboradores nuevos, actualizar tus números y tu parte mensual. Empieza con la entrega. Mes a mes y sin permanencia tras el primer año.</span></td><td class="v">180 €/mes<small>el primer año</small><small>280 €/mes desde el segundo</small></td></tr>
-          <tr><td class="k">Cambios grandes y ampliaciones<br><span class="note">Lo que no es ajustar sino construir: una pieza nueva, rehacer una parte o ampliar el sistema. <b>No entra en el mantenimiento</b>: te lo presupuesto aparte antes de hacerlo, y tú decides.</span></td><td class="v">aparte</td></tr>
-          <tr><td class="k">Herramientas<br><span class="note">WhatsApp, línea de llamadas con grabación, servidor e inteligencia artificial, <b>a coste real</b> y sin margen: entre 100 y 250 €/mes según uso.</span></td><td class="v">100-250 €/mes<small>a coste real</small></td></tr>
-        </table>
-        <p class="note">Factura <b>Seeds4Leads</b> (PowerUp Consulting LLC) como servicio de consultoría online. Importes <b>sin IVA</b>. Pagos por transferencia en euros.</p>
-      </div>
-
-      <div class="card">
-        <div class="over">La cuenta</div>
-        <h2>Un activo, no un gasto</h2>
-        <p>Tu piso de 2 habitaciones te deja unos <b>3.500 € al año</b>; la casa grande de 4 habitaciones con piscina, unos <b>7.000 €</b>.</p>
-        <div class="anchorbox">
-          <div class="a">
-            <div class="lbl">Anuncios, en el mejor caso</div>
-            <div class="num">10.500 €/año</div>
-            <p>Traen los 3 propietarios que buscas para marzo. Y ahí se para: para seguir, vuelves a pagar.</p>
-          </div>
-          <div class="a good">
-            <div class="lbl">Tu sistema, a uno al mes</div>
-            <div class="num">42.000 €/año</div>
-            <p><b>12 propietarios</b> que te dejan comisión cada año que sigan contigo. Primer año con la opción A: unos 5.000-7.000 € (1.950 + 180 × 10,5 meses + herramientas de 100-250 €/mes).</p>
-          </div>
-        </div>
-        <div class="rule" style="margin-top:10px">Inmobiliaria y anuncios son <b>vivir de alquiler</b>: pagas, se acaba y vuelta a empezar. Esto es <b>comprar</b>: renta cada mes y, con cada llamada y cada colaborador, vale más.</div>
-        <details>
-          <summary>Ver la comparación completa</summary>
-          <div class="anchorbox">
-            <div class="a">
-              <div class="lbl">Lo que tenías pensado · anuncios</div>
-              <div class="num">500-600 €</div>
-              <p>2 o 3 meses, y cuando dejas de pagar, se apaga.</p>
-              <p>A desconocidos, al lado de Rentitup y Welcs.</p>
-              <p>Sin garantía. Al acabar, no te queda nada.</p>
-            </div>
-            <div class="a">
-              <div class="lbl">Inmobiliaria</div>
-              <div class="num">400 € <span style="font-size:13px">cada vez</span></div>
-              <p>Un propietario, y vuelta a empezar.</p>
-              <p>A quien vive de la compraventa y no le interesa.</p>
-              <p>Ya viste que no quisieron.</p>
-            </div>
-            <div class="a good">
-              <div class="lbl">Tu sistema · tu activo</div>
-              <div class="num">1.950 € <span style="font-size:13px">de arranque</span></div>
-              <p>Sigue captando el mes 4, el 12 y el 24.</p>
-              <p>A propietarios que llegan recomendados por alguien de confianza.</p>
-              <p>Con riesgo compartido. Y tu red, tu guion y tus datos son tuyos.</p>
-            </div>
-          </div>
-          <p class="note">Tu objetivo eran 3 propietarios para marzo: es el arranque, no el techo.</p>
-        </details>
-      </div>
-
-      <div class="card guarantee">
-        <span class="badge-h">♥ Los dos arriesgamos</span>
-        <h2>Garantía: el riesgo lo compartimos</h2>
-        <p>El ritmo que buscamos es <b>un propietario al mes</b>. Si a los <b>6 meses de la entrega</b> no ha entrado ningún propietario por el sistema, y tú has hecho tus llamadas, <b>eliges tú</b>: o te devuelvo <b>la mitad de lo que pagaste por el montaje</b> y asumo yo ese riesgo, o <b>seguimos trabajando, ajustando y revisando</b> hasta que lleguen.</p>
-        <div class="ask" style="background:var(--red-bg)"><span class="n" style="color:var(--red)">½</span><span><b>Tu parte:</b> media hora al día, 3 llamadas a posibles colaboradores desde la línea del sistema.</span></div>
-        <p class="note">Las herramientas, al ser un coste real ya gastado, no entran en la devolución. Vale para las dos opciones.</p>
-      </div>
-    </details>
   </div>
 
-  <div class="card" style="border-left-color:var(--green)">
-    <div class="over" style="color:var(--green)">Cómo arrancamos</div>
-    <h2>Tres pasos, sin prisa</h2>
-    <div class="ask"><span class="n">1</span><span><b>Cuando lo decidas, dime cuál de las dos</b> y te mando la factura de arranque con los datos para la transferencia.</span></div>
-    <div class="ask"><span class="n">2</span><span><b>Pásame tus números</b>: facturación de tus pisos por zona y tipo, y tus condiciones con el propietario. Me basta con un Excel o con una charla de media hora.</span></div>
-    <div class="ask"><span class="n">3</span><span><b>Bloquea tu media hora diaria</b> en la agenda. Y piensa en los primeros colaboradores: la gente de limpieza, mantenimiento o gestoría con la que ya trabajas. Con ellos empiezan tus llamadas.</span></div>
-  </div>
+  <details class="reveal">
+    <summary>Ya lo he visto: ver la propuestaYa lo he visto: enséñame la propuesta →nbsp;→</summary>
 
-  <div class="card">
-    <div class="over">Opcional</div>
-    <h2>Y si funciona, también puede ser negocio para ti</h2>
-    <p>Si conoces otras gestoras o empresas a las que les pueda servir este sistema, u otro parecido, y acaban trabajando conmigo, <b>te llevas el 20 % del montaje</b>.</p>
+    <div class="card" style="margin-top:0">
+      <div class="over">Tu inversión</div>
+      <h2>Pago por resultados o en propiedad</h2>
+      <p>Ya has visto lo que marca el mercado: de unos <b>20.000 €</b> con un profesional pequeño a <b>45.000 €</b> con una empresa grande. Mi propuesta:</p>
+      <div class="anchorbox two">
+        <div class="a good">
+          <div class="lbl">Recomendada</div>
+          <div class="num">Pago por resultados<br>1.950 € <span>de arranque simbólico</span></div>
+          <p>975 € al empezar + 975 € a la entrega.</p>
+          <p>El montaje lo invierto yo y solo lo recupero si funciona: me llevo el <b>20 % de lo que te deje cada propietario nuevo</b> que entre por el sistema. Tu cartera actual no cuenta, y todo queda registrado: lo ves igual que yo. Funciona como un renting: lo usas desde el primer día y, si un día lo quieres en propiedad, te descuento el arranque. Lo revisamos cada año.</p>
+        </div>
+        <div class="a">
+          <div class="lbl">En propiedad</div>
+          <div class="num"><s style="font-size:15px;color:var(--muted);font-weight:600">14.900 €</s> 9.900 € <span style="display:block;white-space:nowrap">precio especial para ti</span></div>
+          <p>4.950 € al empezar + 4.950 € a la entrega.</p>
+          <p>Tuyo desde la entrega, sin porcentaje.</p>
+        </div>
+      </div>
+      <p style="margin:12px 0 2px"><b>Cada mes, en las dos opciones</b></p>
+      <table>
+        <tr><th>Concepto</th><th style="text-align:right">Precio</th></tr>
+        <tr><td class="k">Mantenimiento<br><span class="note">Empieza con la entrega y no tiene permanencia tras el primer año.</span></td><td class="v">180 €/mes<small>el primer año</small><small>280 €/mes desde el segundo</small></td></tr>
+        <tr><td class="k">Herramientas<br><span class="note">A coste real, según uso.</span></td><td class="v">100-250 €/mes<small>a coste real</small></td></tr>
+        <tr><td class="k">Cambios grandes<br><span class="note">Te los presupuesto antes de hacerlos. Queda fuera, y se presupuesta aparte: anuncios, web completa o cualquier cosa que no esté en la lista.</span></td><td class="v">aparte</td></tr>
+      </table>
+      <p class="note" style="margin-top:10px">Los datos de tus propietarios y colaboradores son siempre tuyos.</p>
+      <p class="note">Factura <b>Seeds4Leads</b> (PowerUp Consulting LLC) como servicio de consultoría online. Importes <b>sin IVA</b>. Pagos por transferencia en euros.</p>
+    </div>
+
+    <div class="card">
+      <div class="over">La cuenta</div>
+      <h2>Un activo, no un gasto</h2>
+      <div class="cols">
+        <div>
+          <div class="lbl">Lo que tenías en mente</div>
+          <div class="num">Anuncios</div>
+          <p>500-600 € en anuncios durante 2 o 3 meses, para 3 propietarios en marzo.</p>
+          <p>Sin garantía y, cuando dejas de pagar, se apaga.</p>
+        </div>
+        <div>
+          <div class="lbl">Inmobiliaria</div>
+          <div class="num">400 € por propietario</div>
+          <p>Uno, y vuelta a empezar. Y no te hicieron caso.</p>
+        </div>
+        <div class="good">
+          <div class="lbl">Tu sistema</div>
+          <div class="num">1.950 € una vez</div>
+          <p>(o 9.900 € en propiedad) + el mantenimiento. Sigue captando el mes 4, el 12 y el 24.</p>
+        </div>
+      </div>
+      <div class="rule" style="margin-top:10px"><b>El 20 % no sale de tu bolsillo</b>: sale de comisiones nuevas que hoy no tienes, y se liquida cada mes sobre lo que CBA facture a ese propietario.<br><br>Con tus números: tu piso de 2 habitaciones te deja unos 3.500 € al año y la casa grande con piscina unos 7.000 €. <b>De media, unos 5.250 € al año por propietario nuevo</b> (unos 440 € al mes):<br>· <b>Para CBA: unos 4.200 € al año</b> (350 €/mes)<br>· Para mí, el 20 %: unos 1.050 € al año (unos 90 €/mes)<br><br>A un propietario al mes, son 12 al año: <b>unos 50.000 € al año más para CBA</b> (unos 4.200 € al mes cuando estén los 12), que siguen mientras sigan contigo.<br><br><b>No es una pérdida, es beneficio nuevo:</b> sin el sistema, ese propietario no existe y son 0 €; con él, son 4.200 € al año para CBA.<br><br><b>Una idea:</b> como estos propietarios llegan con más valor (su informe, la recomendación de alguien de confianza y el seguimiento), puedes ajustar tu comisión según el inmueble, por ejemplo 3 o 4 puntos (del 15 % al 18-19 %). Así el 20 % queda prácticamente cubierto y cobras lo mismo que hoy.</div>
+      <p style="margin-top:12px">Pagar anuncios o a una inmobiliaria es como <b>vivir de alquiler</b>: pagas, se acaba, y cuando dejas de pagar no te queda nada. Montar este sistema es como <b>comprar un piso</b>: lo pagas una vez y te da renta cada mes. Y cada colaborador que se suma lo hace valer más.</p>
+    </div>
+
+    <div class="card">
+      <div class="over">Qué pone cada uno</div>
+      <h2>Cada uno su parte</h2>
+      <div class="two2">
+        <div><div class="ic">🛠️</div><h3>Yo</h3>Monto el sistema, lo mantengo, te preparo la lista y el guion y lo pulimos cada semana.</div>
+        <div><div class="ic">📞</div><h3>Tú</h3>Tu media hora diaria con 3 llamadas, los datos de tu cartera para el simulador y contestar a los propietarios en 48 horas.</div>
+      </div>
+      <p>Lo dejamos en un acuerdo sencillo por escrito. Las llamadas quedan registradas, y ese registro es nuestra referencia común. Yo te garantizo que lleguen propietarios; cerrarlos es cosa tuya.</p>
+    </div>
+
+    <div class="card guarantee">
+      <span class="badge-h">♥ Los dos arriesgamos</span>
+      <h2>Garantía: el riesgo lo compartimos</h2>
+      <p>El ritmo que buscamos es <b>un propietario al mes</b>. Si a los <b>6 meses de la entrega</b> no ha entrado ningún propietario por el sistema, y tú has hecho tus llamadas, <b>eliges tú</b>: o te devuelvo <b>la mitad de lo que pagaste por el montaje</b> y asumo yo ese riesgo, o <b>seguimos trabajando, ajustando y revisando</b> hasta que lleguen.</p>
+      <div class="ask" style="background:var(--red-bg)"><span class="n" style="color:var(--red)">½</span><span><b>Tu parte:</b> media hora al día, 3 llamadas a posibles colaboradores desde la línea del sistema.</span></div>
+      <p class="note">Las herramientas no entran en la devolución: es lo que ya se ha pagado a terceros (WhatsApp, línea, servidor). Vale para las dos opciones.</p>
+    </div>
+  </details>
+
+  <div class="partner">
+    <div class="ic">🤝</div>
+    <h2>Programa de partner Human·ia</h2>
+    <div class="psteps">
+      <div><span class="n">1</span><br>Conoces una gestora, inmobiliaria o empresa a la que le iría bien un sistema así, u otro con IA.</div>
+      <div><span class="n">2</span><br>Me la presentas y contrata su montaje.</div>
+      <div class="last"><span class="n">3</span><br><b>Te llevas el 15 % del montaje.</b></div>
+    </div>
+    <p style="text-align:center;margin:14px 0 0"><span style="display:block;font-size:13px;color:var(--muted)">Por ejemplo, un montaje de 10.000 €</span><span style="font-size:34px;font-weight:800;color:var(--navy)">1.500 €</span> <span style="font-weight:700">para ti</span></p>
   </div>
 
   <div class="cta">
     <b>¿Lo hablamos?</b>
-    <p>Míratelo con calma, compruébalo con ChatGPT si quieres, y lo comentamos por WhatsApp o en una llamada, cuando te vaya bien. Sin prisa.</p>
+    <p>Si te encaja, lo hablamos y te explico cómo arrancamos. Por WhatsApp o en una llamada, cuando te vaya bien.</p>
     <a class="btn" href="https://wa.me/34606551362?text=Hola%20Xavi%2C%20he%20visto%20la%20propuesta%20del%20sistema%20para%20CBA" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
     <div class="by"><b>Xavi Riera</b><span>Human·ia · Tecnolog·IA con Alma</span></div>
   </div>
